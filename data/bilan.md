@@ -1,6 +1,6 @@
 # Bilan des incohérences
 
-Du 24/12/2026 09:40 au 24/12/2026 22:44 UTC : 1344 passages, 11.1 h réellement surveillées, 4548 marchés dans 1041 groupes au dernier passage.
+Du 24/12/2026 09:40 au 24/12/2026 22:51 UTC : 1358 passages, 11.2 h réellement surveillées, 4515 marchés dans 1037 groupes au dernier passage.
 
 | En moyenne à chaque passage | Groupes |
 |---|---|
@@ -14,13 +14,13 @@ Gain garanti maximal de chaque écart, frais déduits. L'argent reste bloqué ju
 
 | Argent bloqué | Écarts | Gain total | Mise totale | Gain médian | Durée médiane |
 |---|---|---|---|---|---|
-| 31 jours ou moins | 44 | 209.55 $ | 59274 $ | 0.35 $ | 31 min |
-| plus de 31 jours | 20 | 59.35 $ | 10958 $ | 2.72 $ | 5.5 h |
+| 31 jours ou moins | 44 | 209.55 $ | 59274 $ | 0.35 $ | 37 min |
+| plus de 31 jours | 20 | 100.39 $ | 12968 $ | 3.39 $ | 5.6 h |
 
 | Famille | Écarts | Gain total |
 |---|---|---|
 | cours touché | 25 | 194.98 $ |
-| seuils | 23 | 51.11 $ |
+| seuils | 23 | 92.15 $ |
 | échéances | 5 | 17.14 $ |
 | tranches de température | 1 | 3.69 $ |
 | seuils et tranches de cours | 10 | 1.98 $ |
@@ -40,10 +40,13 @@ Gain garanti maximal de chaque écart, frais déduits. L'argent reste bloqué ju
     - YES à 0.003 × 13692 : Will Bitcoin dip to $30,000 in December?
     - NO à 0.994 × 13692 : Will Bitcoin dip to $30,000 by December 31, 2026?
     - NO à 0.955 × 410 : Will Bitcoin dip to $40,000 in December?
+- **41.15 $ pour 2040 $** (2.0%, soit 2% par an), bloqué 372 j, visible 11 min, le 24/12 22:39
+    - YES à 0.970 × 2081 : Variational FDV above $100M one day after launch?
+    - NO à 0.010 × 2081 : Variational FDV above $200M one day after launch?
 - **12.55 $ pour 1473 $** (0.9%, soit 42% par an), bloqué 7 j, visible 7 min, le 24/12 18:58
     - YES à 0.080 × 1486 : Will Solana dip to $50 by December 31, 2026?
     - NO à 0.910 × 1486 : Will Solana dip to $50 in December?
-- **7.74 $ pour 1002 $** (0.8%, soit 1% par an), bloqué 372 j, visible 5.5 h, le 24/12 17:17
+- **7.74 $ pour 1002 $** (0.8%, soit 1% par an), bloqué 372 j, visible 5.6 h, le 24/12 17:17
     - YES à 0.130 × 1010 : Base FDV above $8B one day after launch?
     - NO à 0.860 × 1010 : Base FDV above $10B one day after launch?
 - **7.48 $ pour 4972 $** (0.1%, soit 7% par an), bloqué 7 j, visible 56 min, le 24/12 17:25
@@ -66,16 +69,13 @@ Gain garanti maximal de chaque écart, frais déduits. L'argent reste bloqué ju
 - **5.20 $ pour 647 $** (0.8%, soit 1% par an), bloqué 373 j, visible 5.8 h, le 24/12 09:40
     - YES à 0.110 × 652 : Unit FDV above $1B one day after launch?
     - NO à 0.880 × 652 : Unit FDV above $1.5B one day after launch?
-- **4.02 $ pour 500 $** (0.8%, soit 1% par an), bloqué 372 j, visible 5.5 h, le 24/12 17:17
+- **4.02 $ pour 500 $** (0.8%, soit 1% par an), bloqué 372 j, visible 5.6 h, le 24/12 17:17
     - YES à 0.110 × 504 : Unit FDV above $1B one day after launch?
     - NO à 0.880 × 504 : Unit FDV above $1.5B one day after launch?
 - **3.97 $ pour 969 $** (0.4%, soit 1% par an), bloqué 281 j, visible 3.2 h, le 24/12 12:18
     - YES à 0.044 × 973 : Will Abstract launch a token by September 30, 2027?
     - NO à 0.951 × 973 : Will Abstract launch a token by June 30, 2027?
 - **3.97 $ pour 969 $** (0.4%, soit 1% par an), bloqué 280 j, visible 110 min, le 24/12 17:17
-    - YES à 0.044 × 973 : Will Abstract launch a token by September 30, 2027?
-    - NO à 0.951 × 973 : Will Abstract launch a token by June 30, 2027?
-- **3.94 $ pour 969 $** (0.4%, soit 1% par an), bloqué 281 j, visible 22 min, le 24/12 09:53
     - YES à 0.044 × 973 : Will Abstract launch a token by September 30, 2027?
     - NO à 0.951 × 973 : Will Abstract launch a token by June 30, 2027?
 
@@ -89,7 +89,7 @@ Coût, frais compris, du panier le moins cher qui rapporte 1 $ à coup sûr. Sou
 | seuils et tranches de cours | 0.9349 | 0.9957 |
 | température min / max | 0.9755 | 1.0008 |
 | tranches de température | 0.9755 | 1.0008 |
-| seuils | 0.9801 | 0.9801 |
+| seuils | 0.9774 | 0.9801 |
 | cours touché, périodes emboîtées | 0.9808 | 0.9961 |
 | échéances | 0.9832 | 0.9959 |
 | cours touché | 0.9909 | 0.9961 |
