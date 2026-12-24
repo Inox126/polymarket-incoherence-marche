@@ -134,6 +134,20 @@ def test_touche_et_frais_inconnus():
     assert ms[0].grandeur.debut == datetime(2026, 12, 24, 5, tzinfo=timezone.utc)
 
 
+def test_seuil_remis_en_vente():
+    """Remis en vente aujourd'hui, le marché du mois ignore ce qui a précédé."""
+    src = "https://www.binance.com/en/trade/BTC_USDT"
+    d = 'any Binance 1 minute candle {} has a final High price equal to or greater'
+    def lire(clause, debut):
+        ev = {"slug": "what-price-will-bitcoin-hit-in-december-2026", "markets": [
+            brut("↑ 50,000", "2027-01-01T05:00:00Z", desc=d.format(clause), resolutionSource=src, startDate=debut)]}
+        return c.lire_evenement(ev, NOW)[0].grandeur
+    neuf = lire("from the creation of this market", "2026-12-24T06:00:00Z")
+    mois = lire("during the month", "2026-12-24T06:00:00Z")
+    assert neuf.debut == datetime(2026, 12, 24, 6, tzinfo=timezone.utc) and mois.debut == c.ANCIEN
+    assert c.inferieure(neuf, mois) and not c.inferieure(mois, neuf)
+
+
 def test_suivi_et_bilan(tmp_path, monkeypatch):
     monkeypatch.setattr(releve, "DATA_DIR", tmp_path)
     monkeypatch.setattr(bilan, "DATA_DIR", tmp_path)

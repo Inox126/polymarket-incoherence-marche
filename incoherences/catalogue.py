@@ -135,13 +135,16 @@ def _f(x) -> Optional[float]:
 def _debut_fenetre(slug: str, fin: datetime, m: dict) -> Optional[datetime]:
     """Début de la période « touche X » d'après le type d'événement."""
     ny = fin.astimezone(NY)
+    # un seuil déjà touché est souvent remis en vente : seule compte alors la suite
+    if re.search(r"creation of this market", m.get("description") or "", re.I):
+        return _dt(m.get("startDate"))
     if re.search(rf"-on-(?:{MOIS})-\d+", slug):
         return (ny - timedelta(days=1)).astimezone(timezone.utc)
     if re.search(rf"-(?:{MOIS})-\d+-(?:(?:{MOIS})-)?\d+(?:-\d{{4}})?$", slug):
         return (ny - timedelta(days=7)).astimezone(timezone.utc)
     if re.search(rf"-in-(?:{MOIS})", slug):
         return ((ny - timedelta(days=1)).replace(day=1)).astimezone(timezone.utc)
-    return _dt(m.get("startDate"))      # seul le cours après la création compte
+    return _dt(m.get("startDate"))
 
 
 def _touche(genre: str, seuil: float) -> tuple[float, float]:
