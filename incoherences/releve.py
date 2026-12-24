@@ -26,7 +26,7 @@ from .client import make_client
 DATA_DIR = Path(os.environ.get("INCOHERENCES_DATA_DIR",
                                Path(__file__).resolve().parent.parent / "data"))
 CATALOGUE_S = 600           # relecture de la liste des marchés
-GAIN_MIN = 0.10             # en dollars ; en dessous, poussière sans intérêt
+GAIN_MIN = 0.10             # en dollars ; en dessous, sans intérêt
 
 
 @dataclass
@@ -113,7 +113,7 @@ class Detecteur:
         offres = (carnets.offres_gamma(self.marches) if self.gamma
                   else carnets.offres_rapides(self.client, self.marches))
         t1 = time.monotonic()
-        couts, brut, candidats = {}, 0, []
+        couts, seuls, brut, candidats = {}, {}, 0, []      # les groupes simples viennent d'abord
         for g, A in self.groupes:
             c = logique.cout_unitaire(g, A, offres)
             f = g.famille
@@ -121,6 +121,10 @@ class Detecteur:
             # les frais ne dépassent jamais 5 c par dollar : inutile de chercher plus loin
             if not g.y and c < 1.05 and logique.cout_unitaire(g, A, offres, False) < 1 - 1e-6:
                 brut += 1
+            if not g.y:
+                seuls[g.x[0].grandeur] = c
+            elif c > min(seuls.get(ms[0].grandeur, 9.0) for ms in (g.x, g.y)) - 1e-6:
+                continue        # le lien entre les deux grandeurs n'apporte rien de plus
             if c < 1 - logique.MARGE:
                 candidats.append((g, A))
         vus = []

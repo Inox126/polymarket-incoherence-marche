@@ -24,7 +24,7 @@ from .catalogue import Groupe, Marche
 
 # Offre de vente : jeton -> [(prix, quantité), ...] du moins cher au plus cher
 Offres = dict[str, list[tuple[float, float]]]
-MARGE = 0.005           # on exige au moins 0,5 c de gain par dollar garanti
+MARGE = 0.001           # on exige au moins 0,1 c de gain par dollar garanti
 
 
 @dataclass

@@ -14,7 +14,7 @@ Pas besoin de prédire quoi que ce soit : si « BTC > 90 000 » se vend moins ch
    dans le même ordre.
 3. **Logique** (`logique.py`) : un programme linéaire cherche le panier d'achats qui
    maximise `encaissement dans le pire des cas - coût - frais`, avec les prix et les
-   quantités réellement proposés à la vente. Il faut au moins 0,5 c de gain par dollar
+   quantités réellement proposés à la vente. Il faut au moins 0,1 c de gain par dollar
    garanti, 0,10 $ au total, et la taille d'ordre minimale sur chaque jambe.
 4. **Relevé** (`releve.py`) : un passage toutes les 30 secondes. Un écart n'est retenu
    qu'après relecture de tous les carnets du groupe dans la même requête, puis il est
