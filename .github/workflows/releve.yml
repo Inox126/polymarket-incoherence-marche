@@ -1,0 +1,56 @@
+name: Relevé des incohérences
+
+# Les horaires GitHub sont peu fiables (souvent plusieurs heures de retard). Chaque
+# relevé dure donc près de 6 h et le suivant attend dans la file que celui-ci finisse.
+# Dépôt privé : les minutes GitHub Actions sont limitées, on se contente de 2 minutes.
+on:
+  schedule:
+    - cron: "17 * * * *"
+  workflow_dispatch:
+    inputs:
+      minutes:
+        description: "Durée en minutes (vide = automatique)"
+        default: ""
+
+permissions:
+  contents: write
+
+concurrency:
+  group: releve
+  cancel-in-progress: false
+
+jobs:
+  releve:
+    runs-on: ubuntu-latest
+    timeout-minutes: 355
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - name: Relever et enregistrer
+        env:
+          GH_TOKEN: ${{ github.token }}
+          MINUTES: ${{ inputs.minutes }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          if [ -z "$MINUTES" ]; then
+            if [ "$(gh api "repos/$GITHUB_REPOSITORY" -q .private)" = false ]; then MINUTES=335; else MINUTES=2; fi
+          fi
+          fin=$(( $(date +%s) + MINUTES * 60 ))
+          code=0
+          # par tranches de 55 min, pour enregistrer les données au fur et à mesure
+          while reste=$(( (fin - $(date +%s) + 30) / 60 )); [ "$reste" -ge 1 ] && [ "$code" -eq 0 ]; do
+            python -m incoherences.releve --minutes $(( reste < 55 ? reste : 55 )) || code=$?
+            python -m incoherences.bilan > /dev/null
+            git add data
+            if ! git diff --cached --quiet; then
+              git commit -qm "relevés $(date -u +%Y-%m-%dT%H:%MZ)"
+              git pull -q --rebase && git push -q
+            fi
+          done
+          cat data/bilan.md >> "$GITHUB_STEP_SUMMARY"
+          exit $code
