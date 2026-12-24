@@ -1,12 +1,12 @@
 # Bilan des incohérences
 
-Du 24/12/2026 09:40 au 24/12/2026 20:55 UTC : 1124 passages, 9.3 h réellement surveillées, 4625 marchés dans 1051 groupes au dernier passage.
+Du 24/12/2026 09:40 au 24/12/2026 21:50 UTC : 1234 passages, 10.2 h réellement surveillées, 4581 marchés dans 1045 groupes au dernier passage.
 
 | En moyenne à chaque passage | Groupes |
 |---|---|
-| Incohérents avant frais | 21.5 |
-| Encore incohérents après frais et marge | 15.1 |
-| Confirmés, carnets relus, sans doublon | 11.7 |
+| Incohérents avant frais | 21.3 |
+| Encore incohérents après frais et marge | 14.9 |
+| Confirmés, carnets relus, sans doublon | 11.5 |
 
 ## Écarts confirmés
 
@@ -14,14 +14,14 @@ Gain garanti maximal de chaque écart, frais déduits. L'argent reste bloqué ju
 
 | Argent bloqué | Écarts | Gain total | Mise totale | Gain médian | Durée médiane |
 |---|---|---|---|---|---|
-| 31 jours ou moins | 39 | 201.11 $ | 55877 $ | 0.33 $ | 50 min |
-| plus de 31 jours | 18 | 55.24 $ | 9920 $ | 2.72 $ | 3.6 h |
+| 31 jours ou moins | 42 | 205.69 $ | 58349 $ | 0.34 $ | 38 min |
+| plus de 31 jours | 19 | 58.50 $ | 10870 $ | 2.87 $ | 4.5 h |
 
 | Famille | Écarts | Gain total |
 |---|---|---|
-| cours touché | 20 | 186.53 $ |
-| seuils | 22 | 50.92 $ |
-| échéances | 4 | 13.23 $ |
+| cours touché | 23 | 191.12 $ |
+| seuils | 22 | 51.00 $ |
+| échéances | 5 | 16.41 $ |
 | tranches de température | 1 | 3.69 $ |
 | seuils et tranches de cours | 10 | 1.98 $ |
 
@@ -43,7 +43,7 @@ Gain garanti maximal de chaque écart, frais déduits. L'argent reste bloqué ju
 - **12.55 $ pour 1473 $** (0.9%, soit 42% par an), bloqué 7 j, visible 7 min, le 24/12 18:58
     - YES à 0.080 × 1486 : Will Solana dip to $50 by December 31, 2026?
     - NO à 0.910 × 1486 : Will Solana dip to $50 in December?
-- **7.74 $ pour 1002 $** (0.8%, soit 1% par an), bloqué 372 j, visible 3.6 h, le 24/12 17:17
+- **7.74 $ pour 1002 $** (0.8%, soit 1% par an), bloqué 372 j, visible 4.5 h, le 24/12 17:17
     - YES à 0.130 × 1010 : Base FDV above $8B one day after launch?
     - NO à 0.860 × 1010 : Base FDV above $10B one day after launch?
 - **7.48 $ pour 4972 $** (0.1%, soit 7% par an), bloqué 7 j, visible 56 min, le 24/12 17:25
@@ -58,7 +58,7 @@ Gain garanti maximal de chaque écart, frais déduits. L'argent reste bloqué ju
 - **5.60 $ pour 698 $** (0.8%, soit 1% par an), bloqué 373 j, visible 3.2 h, le 24/12 09:40
     - YES à 0.110 × 703 : Hotstuff FDV above $150M one day after launch?
     - NO à 0.880 × 703 : Hotstuff FDV above $200M one day after launch?
-- **5.28 $ pour 1921 $** (0.3%, soit 14% par an), bloqué 7 j, visible 50 min, le 24/12 20:04
+- **5.28 $ pour 1921 $** (0.3%, soit 14% par an), bloqué 7 j, visible 58 min, le 24/12 20:04
     - YES à 0.019 × 1066 : Will Bitcoin dip to $35,000 by December 31, 2026?
     - YES à 0.067 × 860 : Will Bitcoin dip to $40,000 by December 31, 2026?
     - NO à 0.928 × 860 : Will Bitcoin dip to $40,000 in December?
@@ -66,18 +66,18 @@ Gain garanti maximal de chaque écart, frais déduits. L'argent reste bloqué ju
 - **5.20 $ pour 647 $** (0.8%, soit 1% par an), bloqué 373 j, visible 5.8 h, le 24/12 09:40
     - YES à 0.110 × 652 : Unit FDV above $1B one day after launch?
     - NO à 0.880 × 652 : Unit FDV above $1.5B one day after launch?
-- **3.97 $ pour 969 $** (0.4%, soit 1% par an), bloqué 281 j, visible 3.2 h, le 24/12 12:18
+- **4.02 $ pour 500 $** (0.8%, soit 1% par an), bloqué 372 j, visible 4.5 h, le 24/12 17:17
+    - YES à 0.110 × 504 : Unit FDV above $1B one day after launch?
+    - NO à 0.880 × 504 : Unit FDV above $1.5B one day after launch?
+- **3.97 $ pour 969 $** (0.4%, soit 1% par an), bloqué 280 j, visible 110 min, le 24/12 17:17
     - YES à 0.044 × 973 : Will Abstract launch a token by September 30, 2027?
     - NO à 0.951 × 973 : Will Abstract launch a token by June 30, 2027?
-- **3.97 $ pour 969 $** (0.4%, soit 1% par an), bloqué 280 j, visible 110 min, le 24/12 17:17
+- **3.97 $ pour 969 $** (0.4%, soit 1% par an), bloqué 281 j, visible 3.2 h, le 24/12 12:18
     - YES à 0.044 × 973 : Will Abstract launch a token by September 30, 2027?
     - NO à 0.951 × 973 : Will Abstract launch a token by June 30, 2027?
 - **3.94 $ pour 969 $** (0.4%, soit 1% par an), bloqué 281 j, visible 22 min, le 24/12 09:53
     - YES à 0.044 × 973 : Will Abstract launch a token by September 30, 2027?
     - NO à 0.951 × 973 : Will Abstract launch a token by June 30, 2027?
-- **3.94 $ pour 491 $** (0.8%, soit 1% par an), bloqué 372 j, visible 3.6 h, le 24/12 17:17
-    - YES à 0.110 × 494 : Unit FDV above $1B one day after launch?
-    - NO à 0.880 × 494 : Unit FDV above $1.5B one day after launch?
 
 ## À quelle distance d'un écart ?
 
