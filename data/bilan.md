@@ -1,6 +1,6 @@
 # Bilan des incohérences
 
-Du 24/12/2026 09:40 au 25/12/2026 08:09 UTC : 2032 passages, 16.8 h réellement surveillées, 4862 marchés dans 1091 groupes au dernier passage.
+Du 24/12/2026 09:40 au 25/12/2026 08:10 UTC : 2034 passages, 16.8 h réellement surveillées, 4859 marchés dans 1091 groupes au dernier passage.
 
 | En moyenne à chaque passage | Groupes |
 |---|---|
@@ -47,7 +47,7 @@ Gain garanti maximal de chaque écart, frais déduits. L'argent reste bloqué ju
 - **41.15 $ pour 2040 $** (2.0%, soit 2% par an), bloqué 372 j, visible 11 min, le 24/12 22:39
     - YES à 0.970 × 2081 : Variational FDV above $100M one day after launch?
     - NO à 0.010 × 2081 : Variational FDV above $200M one day after launch?
-- **35.56 $ pour 8845 $** (0.4%, soit 21% par an), bloqué 7 j, visible 39 min, le 25/12 07:30
+- **35.56 $ pour 8845 $** (0.4%, soit 21% par an), bloqué 7 j, visible 40 min, le 25/12 07:30
     - YES à 0.003 × 8880 : Will Solana dip to $40 by December 31, 2026?
     - NO à 0.991 × 982 : Will Solana dip to $30 by December 31, 2026?
     - NO à 0.995 × 433 : Will Solana dip to $40 in December?
