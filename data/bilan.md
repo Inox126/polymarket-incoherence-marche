@@ -1,6 +1,6 @@
 # Bilan des incohérences
 
-Du 24/12/2026 09:40 au 25/12/2026 08:03 UTC : 2018 passages, 16.7 h réellement surveillées, 4862 marchés dans 1091 groupes au dernier passage.
+Du 24/12/2026 09:40 au 25/12/2026 08:09 UTC : 2032 passages, 16.8 h réellement surveillées, 4862 marchés dans 1091 groupes au dernier passage.
 
 | En moyenne à chaque passage | Groupes |
 |---|---|
@@ -14,8 +14,8 @@ Gain garanti maximal de chaque écart, frais déduits. L'argent reste bloqué ju
 
 | Argent bloqué | Écarts | Gain total | Mise totale | Gain médian | Durée médiane |
 |---|---|---|---|---|---|
-| 31 jours ou moins | 62 | 445.87 $ | 106314 $ | 0.38 $ | 31 min |
-| plus de 31 jours | 29 | 134.51 $ | 19763 $ | 2.87 $ | 5.5 h |
+| 31 jours ou moins | 62 | 445.87 $ | 106314 $ | 0.38 $ | 35 min |
+| plus de 31 jours | 29 | 134.51 $ | 19763 $ | 2.87 $ | 5.6 h |
 
 | Famille | Écarts | Gain total |
 |---|---|---|
@@ -28,7 +28,7 @@ Gain garanti maximal de chaque écart, frais déduits. L'argent reste bloqué ju
 
 ## Les 15 plus gros
 
-- **161.16 $ pour 25724 $** (0.6%, soit 33% par an), bloqué 7 j, visible 2.2 h, le 25/12 05:54
+- **161.16 $ pour 25724 $** (0.6%, soit 33% par an), bloqué 7 j, visible 2.3 h, le 25/12 05:54
     - YES à 0.030 × 25886 : Will Bitcoin dip to $40,000 by December 31, 2026?
     - NO à 0.963 × 25886 : Will Bitcoin dip to $40,000 in December?
 - **59.11 $ pour 9134 $** (0.6%, soit 31% par an), bloqué 8 j, visible 2.2 h, le 24/12 13:02
@@ -47,12 +47,12 @@ Gain garanti maximal de chaque écart, frais déduits. L'argent reste bloqué ju
 - **41.15 $ pour 2040 $** (2.0%, soit 2% par an), bloqué 372 j, visible 11 min, le 24/12 22:39
     - YES à 0.970 × 2081 : Variational FDV above $100M one day after launch?
     - NO à 0.010 × 2081 : Variational FDV above $200M one day after launch?
-- **35.56 $ pour 8845 $** (0.4%, soit 21% par an), bloqué 7 j, visible 31 min, le 25/12 07:30
+- **35.56 $ pour 8845 $** (0.4%, soit 21% par an), bloqué 7 j, visible 39 min, le 25/12 07:30
     - YES à 0.003 × 8880 : Will Solana dip to $40 by December 31, 2026?
     - NO à 0.991 × 982 : Will Solana dip to $30 by December 31, 2026?
     - NO à 0.995 × 433 : Will Solana dip to $40 in December?
     - NO à 0.993 × 7465 : Will Solana dip to $30 in December?
-- **17.05 $ pour 3472 $** (0.5%, soit 26% par an), bloqué 7 j, visible 55 min, le 25/12 07:06
+- **17.05 $ pour 3472 $** (0.5%, soit 26% par an), bloqué 7 j, visible 63 min, le 25/12 07:06
     - YES à 0.170 × 3489 : Will Bitcoin reach $55,000 in December?
     - NO à 0.822 × 3489 : Will Bitcoin reach $55,000 by December 31, 2026?
 - **12.55 $ pour 1473 $** (0.9%, soit 42% par an), bloqué 7 j, visible 7 min, le 24/12 18:58
@@ -61,7 +61,7 @@ Gain garanti maximal de chaque écart, frais déduits. L'argent reste bloqué ju
 - **9.14 $ pour 1139 $** (0.8%, soit 1% par an), bloqué 372 j, visible 2.1 h, le 25/12 02:35
     - YES à 0.110 × 1148 : Hotstuff FDV above $150M one day after launch?
     - NO à 0.880 × 1148 : Hotstuff FDV above $200M one day after launch?
-- **8.70 $ pour 1084 $** (0.8%, soit 1% par an), bloqué 372 j, visible 5.5 h, le 25/12 02:35
+- **8.70 $ pour 1084 $** (0.8%, soit 1% par an), bloqué 372 j, visible 5.6 h, le 25/12 02:35
     - YES à 0.110 × 1092 : Unit FDV above $1B one day after launch?
     - NO à 0.880 × 1092 : Unit FDV above $1.5B one day after launch?
 - **7.74 $ pour 1002 $** (0.8%, soit 1% par an), bloqué 372 j, visible 5.6 h, le 24/12 17:17
