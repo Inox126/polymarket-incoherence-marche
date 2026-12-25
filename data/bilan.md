@@ -1,12 +1,12 @@
 # Bilan des incohérences
 
-Du 24/12/2026 09:40 au 25/12/2026 15:04 UTC : 2584 passages, 21.4 h réellement surveillées, 4910 marchés dans 1068 groupes au dernier passage.
+Du 24/12/2026 09:40 au 25/12/2026 15:58 UTC : 2694 passages, 22.3 h réellement surveillées, 4855 marchés dans 1033 groupes au dernier passage.
 
 | En moyenne à chaque passage | Groupes |
 |---|---|
-| Incohérents avant frais | 19.0 |
+| Incohérents avant frais | 18.8 |
 | Encore incohérents après frais et marge | 13.8 |
-| Confirmés, carnets relus, sans doublon | 11.0 |
+| Confirmés, carnets relus, sans doublon | 10.9 |
 
 ## Écarts confirmés
 
@@ -14,21 +14,21 @@ Gain garanti maximal de chaque écart, frais déduits. L'argent reste bloqué ju
 
 | Argent bloqué | Écarts | Gain total | Mise totale | Gain médian | Durée médiane |
 |---|---|---|---|---|---|
-| 31 jours ou moins | 72 | 756.44 $ | 161706 $ | 0.36 $ | 38 min |
-| plus de 31 jours | 36 | 152.47 $ | 24647 $ | 2.72 $ | 4.6 h |
+| 31 jours ou moins | 73 | 756.87 $ | 162133 $ | 0.36 $ | 37 min |
+| plus de 31 jours | 36 | 154.02 $ | 24662 $ | 2.72 $ | 5.5 h |
 
 | Famille | Écarts | Gain total |
 |---|---|---|
 | cours touché | 40 | 737.00 $ |
-| seuils | 45 | 134.51 $ |
-| échéances | 7 | 28.33 $ |
+| seuils | 45 | 135.90 $ |
+| échéances | 7 | 28.49 $ |
 | tranches de température | 1 | 3.69 $ |
+| seuils et tranches de cours | 15 | 3.08 $ |
 | cours final / cours touché | 1 | 2.73 $ |
-| seuils et tranches de cours | 14 | 2.65 $ |
 
 ## Les 15 plus gros
 
-- **296.07 $ pour 51125 $** (0.6%, soit 32% par an), bloqué 7 j, visible 4.6 h, le 25/12 10:30
+- **296.07 $ pour 51125 $** (0.6%, soit 32% par an), bloqué 7 j, visible 5.5 h, le 25/12 10:30
     - YES à 0.010 × 16399 : Will Bitcoin dip to $35,000 by December 31, 2026?
     - YES à 0.032 × 35022 : Will Bitcoin dip to $40,000 by December 31, 2026?
     - NO à 0.961 × 35022 : Will Bitcoin dip to $40,000 in December?
