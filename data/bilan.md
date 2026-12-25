@@ -1,12 +1,12 @@
 # Bilan des incohérences
 
-Du 24/12/2026 09:40 au 25/12/2026 07:08 UTC : 1908 passages, 15.8 h réellement surveillées, 4939 marchés dans 1100 groupes au dernier passage.
+Du 24/12/2026 09:40 au 25/12/2026 08:03 UTC : 2018 passages, 16.7 h réellement surveillées, 4862 marchés dans 1091 groupes au dernier passage.
 
 | En moyenne à chaque passage | Groupes |
 |---|---|
-| Incohérents avant frais | 20.2 |
-| Encore incohérents après frais et marge | 13.9 |
-| Confirmés, carnets relus, sans doublon | 11.0 |
+| Incohérents avant frais | 20.0 |
+| Encore incohérents après frais et marge | 13.8 |
+| Confirmés, carnets relus, sans doublon | 11.1 |
 
 ## Écarts confirmés
 
@@ -14,19 +14,23 @@ Gain garanti maximal de chaque écart, frais déduits. L'argent reste bloqué ju
 
 | Argent bloqué | Écarts | Gain total | Mise totale | Gain médian | Durée médiane |
 |---|---|---|---|---|---|
-| 31 jours ou moins | 56 | 230.36 $ | 67696 $ | 0.36 $ | 31 min |
-| plus de 31 jours | 28 | 131.95 $ | 19443 $ | 2.87 $ | 4.6 h |
+| 31 jours ou moins | 62 | 445.87 $ | 106314 $ | 0.38 $ | 31 min |
+| plus de 31 jours | 29 | 134.51 $ | 19763 $ | 2.87 $ | 5.5 h |
 
 | Famille | Écarts | Gain total |
 |---|---|---|
-| cours touché | 32 | 214.75 $ |
-| seuils | 34 | 118.47 $ |
+| cours touché | 35 | 427.26 $ |
+| seuils | 37 | 121.31 $ |
 | échéances | 6 | 23.15 $ |
 | tranches de température | 1 | 3.69 $ |
+| cours final / cours touché | 1 | 2.73 $ |
 | seuils et tranches de cours | 11 | 2.25 $ |
 
 ## Les 15 plus gros
 
+- **161.16 $ pour 25724 $** (0.6%, soit 33% par an), bloqué 7 j, visible 2.2 h, le 25/12 05:54
+    - YES à 0.030 × 25886 : Will Bitcoin dip to $40,000 by December 31, 2026?
+    - NO à 0.963 × 25886 : Will Bitcoin dip to $40,000 in December?
 - **59.11 $ pour 9134 $** (0.6%, soit 31% par an), bloqué 8 j, visible 2.2 h, le 24/12 13:02
     - YES à 0.050 × 9193 : Will Bitcoin dip to $40,000 by December 31, 2026?
     - NO à 0.942 × 9193 : Will Bitcoin dip to $40,000 in December?
@@ -43,13 +47,21 @@ Gain garanti maximal de chaque écart, frais déduits. L'argent reste bloqué ju
 - **41.15 $ pour 2040 $** (2.0%, soit 2% par an), bloqué 372 j, visible 11 min, le 24/12 22:39
     - YES à 0.970 × 2081 : Variational FDV above $100M one day after launch?
     - NO à 0.010 × 2081 : Variational FDV above $200M one day after launch?
+- **35.56 $ pour 8845 $** (0.4%, soit 21% par an), bloqué 7 j, visible 31 min, le 25/12 07:30
+    - YES à 0.003 × 8880 : Will Solana dip to $40 by December 31, 2026?
+    - NO à 0.991 × 982 : Will Solana dip to $30 by December 31, 2026?
+    - NO à 0.995 × 433 : Will Solana dip to $40 in December?
+    - NO à 0.993 × 7465 : Will Solana dip to $30 in December?
+- **17.05 $ pour 3472 $** (0.5%, soit 26% par an), bloqué 7 j, visible 55 min, le 25/12 07:06
+    - YES à 0.170 × 3489 : Will Bitcoin reach $55,000 in December?
+    - NO à 0.822 × 3489 : Will Bitcoin reach $55,000 by December 31, 2026?
 - **12.55 $ pour 1473 $** (0.9%, soit 42% par an), bloqué 7 j, visible 7 min, le 24/12 18:58
     - YES à 0.080 × 1486 : Will Solana dip to $50 by December 31, 2026?
     - NO à 0.910 × 1486 : Will Solana dip to $50 in December?
 - **9.14 $ pour 1139 $** (0.8%, soit 1% par an), bloqué 372 j, visible 2.1 h, le 25/12 02:35
     - YES à 0.110 × 1148 : Hotstuff FDV above $150M one day after launch?
     - NO à 0.880 × 1148 : Hotstuff FDV above $200M one day after launch?
-- **8.70 $ pour 1084 $** (0.8%, soit 1% par an), bloqué 372 j, visible 4.6 h, le 25/12 02:35
+- **8.70 $ pour 1084 $** (0.8%, soit 1% par an), bloqué 372 j, visible 5.5 h, le 25/12 02:35
     - YES à 0.110 × 1092 : Unit FDV above $1B one day after launch?
     - NO à 0.880 × 1092 : Unit FDV above $1.5B one day after launch?
 - **7.74 $ pour 1002 $** (0.8%, soit 1% par an), bloqué 372 j, visible 5.6 h, le 24/12 17:17
@@ -67,15 +79,6 @@ Gain garanti maximal de chaque écart, frais déduits. L'argent reste bloqué ju
 - **6.67 $ pour 1128 $** (0.6%, soit 28% par an), bloqué 8 j, visible 3.7 h, le 24/12 11:48
     - YES à 0.003 × 1134 : Opensea FDV above $100M one day after launch?
     - NO à 0.991 × 1134 : Opensea FDV above $100M one day after launch?
-- **6.12 $ pour 792 $** (0.8%, soit 1% par an), bloqué 373 j, visible 5.8 h, le 24/12 09:40
-    - YES à 0.130 × 798 : Base FDV above $8B one day after launch?
-    - NO à 0.860 × 798 : Base FDV above $10B one day after launch?
-- **6.00 $ pour 1837 $** (0.3%, soit 0% par an), bloqué 280 j, visible 4.6 h, le 25/12 02:35
-    - YES à 0.044 × 1843 : Will Abstract launch a token by September 30, 2027?
-    - NO à 0.952 × 1843 : Will Abstract launch a token by June 30, 2027?
-- **5.60 $ pour 698 $** (0.8%, soit 1% par an), bloqué 373 j, visible 3.2 h, le 24/12 09:40
-    - YES à 0.110 × 703 : Hotstuff FDV above $150M one day after launch?
-    - NO à 0.880 × 703 : Hotstuff FDV above $200M one day after launch?
 
 ## À quelle distance d'un écart ?
 
