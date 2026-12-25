@@ -1,6 +1,6 @@
 # Bilan des incohérences
 
-Du 24/12/2026 09:40 au 25/12/2026 15:58 UTC : 2694 passages, 22.3 h réellement surveillées, 4855 marchés dans 1033 groupes au dernier passage.
+Du 24/12/2026 09:40 au 25/12/2026 16:05 UTC : 2708 passages, 22.4 h réellement surveillées, 4855 marchés dans 1033 groupes au dernier passage.
 
 | En moyenne à chaque passage | Groupes |
 |---|---|
@@ -15,7 +15,7 @@ Gain garanti maximal de chaque écart, frais déduits. L'argent reste bloqué ju
 | Argent bloqué | Écarts | Gain total | Mise totale | Gain médian | Durée médiane |
 |---|---|---|---|---|---|
 | 31 jours ou moins | 73 | 756.87 $ | 162133 $ | 0.36 $ | 37 min |
-| plus de 31 jours | 36 | 154.02 $ | 24662 $ | 2.72 $ | 5.5 h |
+| plus de 31 jours | 36 | 154.02 $ | 24662 $ | 2.72 $ | 5.6 h |
 
 | Famille | Écarts | Gain total |
 |---|---|---|
@@ -28,7 +28,7 @@ Gain garanti maximal de chaque écart, frais déduits. L'argent reste bloqué ju
 
 ## Les 15 plus gros
 
-- **296.07 $ pour 51125 $** (0.6%, soit 32% par an), bloqué 7 j, visible 5.5 h, le 25/12 10:30
+- **296.07 $ pour 51125 $** (0.6%, soit 32% par an), bloqué 7 j, visible 5.6 h, le 25/12 10:30
     - YES à 0.010 × 16399 : Will Bitcoin dip to $35,000 by December 31, 2026?
     - YES à 0.032 × 35022 : Will Bitcoin dip to $40,000 by December 31, 2026?
     - NO à 0.961 × 35022 : Will Bitcoin dip to $40,000 in December?
