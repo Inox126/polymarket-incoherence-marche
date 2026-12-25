@@ -1,12 +1,12 @@
 # Bilan des incohérences
 
-Du 24/12/2026 09:40 au 24/12/2026 22:51 UTC : 1358 passages, 11.2 h réellement surveillées, 4515 marchés dans 1037 groupes au dernier passage.
+Du 24/12/2026 09:40 au 25/12/2026 03:30 UTC : 1468 passages, 12.1 h réellement surveillées, 4328 marchés dans 1013 groupes au dernier passage.
 
 | En moyenne à chaque passage | Groupes |
 |---|---|
-| Incohérents avant frais | 21.1 |
-| Encore incohérents après frais et marge | 14.8 |
-| Confirmés, carnets relus, sans doublon | 11.4 |
+| Incohérents avant frais | 20.9 |
+| Encore incohérents après frais et marge | 14.6 |
+| Confirmés, carnets relus, sans doublon | 11.3 |
 
 ## Écarts confirmés
 
@@ -14,16 +14,16 @@ Gain garanti maximal de chaque écart, frais déduits. L'argent reste bloqué ju
 
 | Argent bloqué | Écarts | Gain total | Mise totale | Gain médian | Durée médiane |
 |---|---|---|---|---|---|
-| 31 jours ou moins | 44 | 209.55 $ | 59274 $ | 0.35 $ | 37 min |
-| plus de 31 jours | 20 | 100.39 $ | 12968 $ | 3.39 $ | 5.6 h |
+| 31 jours ou moins | 48 | 212.26 $ | 60080 $ | 0.34 $ | 43 min |
+| plus de 31 jours | 28 | 128.55 $ | 17446 $ | 2.72 $ | 2.5 h |
 
 | Famille | Écarts | Gain total |
 |---|---|---|
-| cours touché | 25 | 194.98 $ |
-| seuils | 23 | 92.15 $ |
-| échéances | 5 | 17.14 $ |
+| cours touché | 26 | 196.99 $ |
+| seuils | 32 | 115.54 $ |
+| échéances | 6 | 22.34 $ |
 | tranches de température | 1 | 3.69 $ |
-| seuils et tranches de cours | 10 | 1.98 $ |
+| seuils et tranches de cours | 11 | 2.25 $ |
 
 ## Les 15 plus gros
 
@@ -46,6 +46,12 @@ Gain garanti maximal de chaque écart, frais déduits. L'argent reste bloqué ju
 - **12.55 $ pour 1473 $** (0.9%, soit 42% par an), bloqué 7 j, visible 7 min, le 24/12 18:58
     - YES à 0.080 × 1486 : Will Solana dip to $50 by December 31, 2026?
     - NO à 0.910 × 1486 : Will Solana dip to $50 in December?
+- **9.14 $ pour 1139 $** (0.8%, soit 1% par an), bloqué 372 j, visible 54 min, le 25/12 02:35
+    - YES à 0.110 × 1148 : Hotstuff FDV above $150M one day after launch?
+    - NO à 0.880 × 1148 : Hotstuff FDV above $200M one day after launch?
+- **8.30 $ pour 1034 $** (0.8%, soit 1% par an), bloqué 372 j, visible 54 min, le 25/12 02:35
+    - YES à 0.110 × 1042 : Unit FDV above $1B one day after launch?
+    - NO à 0.880 × 1042 : Unit FDV above $1.5B one day after launch?
 - **7.74 $ pour 1002 $** (0.8%, soit 1% par an), bloqué 372 j, visible 5.6 h, le 24/12 17:17
     - YES à 0.130 × 1010 : Base FDV above $8B one day after launch?
     - NO à 0.860 × 1010 : Base FDV above $10B one day after launch?
@@ -66,18 +72,12 @@ Gain garanti maximal de chaque écart, frais déduits. L'argent reste bloqué ju
     - YES à 0.067 × 860 : Will Bitcoin dip to $40,000 by December 31, 2026?
     - NO à 0.928 × 860 : Will Bitcoin dip to $40,000 in December?
     - NO à 0.979 × 1066 : Will Bitcoin dip to $35,000 in December?
+- **5.20 $ pour 1268 $** (0.4%, soit 1% par an), bloqué 280 j, visible 54 min, le 25/12 02:35
+    - YES à 0.044 × 1273 : Will Abstract launch a token by September 30, 2027?
+    - NO à 0.951 × 1273 : Will Abstract launch a token by June 30, 2027?
 - **5.20 $ pour 647 $** (0.8%, soit 1% par an), bloqué 373 j, visible 5.8 h, le 24/12 09:40
     - YES à 0.110 × 652 : Unit FDV above $1B one day after launch?
     - NO à 0.880 × 652 : Unit FDV above $1.5B one day after launch?
-- **4.02 $ pour 500 $** (0.8%, soit 1% par an), bloqué 372 j, visible 5.6 h, le 24/12 17:17
-    - YES à 0.110 × 504 : Unit FDV above $1B one day after launch?
-    - NO à 0.880 × 504 : Unit FDV above $1.5B one day after launch?
-- **3.97 $ pour 969 $** (0.4%, soit 1% par an), bloqué 281 j, visible 3.2 h, le 24/12 12:18
-    - YES à 0.044 × 973 : Will Abstract launch a token by September 30, 2027?
-    - NO à 0.951 × 973 : Will Abstract launch a token by June 30, 2027?
-- **3.97 $ pour 969 $** (0.4%, soit 1% par an), bloqué 280 j, visible 110 min, le 24/12 17:17
-    - YES à 0.044 × 973 : Will Abstract launch a token by September 30, 2027?
-    - NO à 0.951 × 973 : Will Abstract launch a token by June 30, 2027?
 
 ## À quelle distance d'un écart ?
 
@@ -86,7 +86,7 @@ Coût, frais compris, du panier le moins cher qui rapporte 1 $ à coup sûr. Sou
 | Famille | Meilleur | Médian |
 |---|---|---|
 | cours final / cours touché | 0.9349 | 0.9951 |
-| seuils et tranches de cours | 0.9349 | 0.9957 |
+| seuils et tranches de cours | 0.9349 | 0.9951 |
 | température min / max | 0.9755 | 1.0008 |
 | tranches de température | 0.9755 | 1.0008 |
 | seuils | 0.9774 | 0.9801 |
