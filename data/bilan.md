@@ -1,12 +1,12 @@
 # Bilan des incohérences
 
-Du 24/12/2026 09:40 au 25/12/2026 06:14 UTC : 1798 passages, 14.9 h réellement surveillées, 4884 marchés dans 1094 groupes au dernier passage.
+Du 24/12/2026 09:40 au 25/12/2026 07:08 UTC : 1908 passages, 15.8 h réellement surveillées, 4939 marchés dans 1100 groupes au dernier passage.
 
 | En moyenne à chaque passage | Groupes |
 |---|---|
-| Incohérents avant frais | 20.3 |
-| Encore incohérents après frais et marge | 14.0 |
-| Confirmés, carnets relus, sans doublon | 11.1 |
+| Incohérents avant frais | 20.2 |
+| Encore incohérents après frais et marge | 13.9 |
+| Confirmés, carnets relus, sans doublon | 11.0 |
 
 ## Écarts confirmés
 
@@ -14,13 +14,13 @@ Gain garanti maximal de chaque écart, frais déduits. L'argent reste bloqué ju
 
 | Argent bloqué | Écarts | Gain total | Mise totale | Gain médian | Durée médiane |
 |---|---|---|---|---|---|
-| 31 jours ou moins | 54 | 228.71 $ | 66854 $ | 0.36 $ | 31 min |
-| plus de 31 jours | 28 | 131.95 $ | 19443 $ | 2.87 $ | 3.6 h |
+| 31 jours ou moins | 56 | 230.36 $ | 67696 $ | 0.36 $ | 31 min |
+| plus de 31 jours | 28 | 131.95 $ | 19443 $ | 2.87 $ | 4.6 h |
 
 | Famille | Écarts | Gain total |
 |---|---|---|
-| cours touché | 31 | 213.24 $ |
-| seuils | 33 | 118.33 $ |
+| cours touché | 32 | 214.75 $ |
+| seuils | 34 | 118.47 $ |
 | échéances | 6 | 23.15 $ |
 | tranches de température | 1 | 3.69 $ |
 | seuils et tranches de cours | 11 | 2.25 $ |
@@ -49,13 +49,13 @@ Gain garanti maximal de chaque écart, frais déduits. L'argent reste bloqué ju
 - **9.14 $ pour 1139 $** (0.8%, soit 1% par an), bloqué 372 j, visible 2.1 h, le 25/12 02:35
     - YES à 0.110 × 1148 : Hotstuff FDV above $150M one day after launch?
     - NO à 0.880 × 1148 : Hotstuff FDV above $200M one day after launch?
-- **8.70 $ pour 1084 $** (0.8%, soit 1% par an), bloqué 372 j, visible 3.6 h, le 25/12 02:35
+- **8.70 $ pour 1084 $** (0.8%, soit 1% par an), bloqué 372 j, visible 4.6 h, le 25/12 02:35
     - YES à 0.110 × 1092 : Unit FDV above $1B one day after launch?
     - NO à 0.880 × 1092 : Unit FDV above $1.5B one day after launch?
 - **7.74 $ pour 1002 $** (0.8%, soit 1% par an), bloqué 372 j, visible 5.6 h, le 24/12 17:17
     - YES à 0.130 × 1010 : Base FDV above $8B one day after launch?
     - NO à 0.860 × 1010 : Base FDV above $10B one day after launch?
-- **7.59 $ pour 2126 $** (0.4%, soit 19% par an), bloqué 7 j, visible 46 min, le 25/12 05:28
+- **7.59 $ pour 2126 $** (0.4%, soit 19% par an), bloqué 7 j, visible 80 min, le 25/12 05:28
     - YES à 0.170 × 2134 : Will Bitcoin reach $55,000 in December?
     - NO à 0.824 × 2134 : Will Bitcoin reach $55,000 by December 31, 2026?
 - **7.48 $ pour 4972 $** (0.1%, soit 7% par an), bloqué 7 j, visible 56 min, le 24/12 17:25
@@ -70,7 +70,7 @@ Gain garanti maximal de chaque écart, frais déduits. L'argent reste bloqué ju
 - **6.12 $ pour 792 $** (0.8%, soit 1% par an), bloqué 373 j, visible 5.8 h, le 24/12 09:40
     - YES à 0.130 × 798 : Base FDV above $8B one day after launch?
     - NO à 0.860 × 798 : Base FDV above $10B one day after launch?
-- **6.00 $ pour 1837 $** (0.3%, soit 0% par an), bloqué 280 j, visible 3.6 h, le 25/12 02:35
+- **6.00 $ pour 1837 $** (0.3%, soit 0% par an), bloqué 280 j, visible 4.6 h, le 25/12 02:35
     - YES à 0.044 × 1843 : Will Abstract launch a token by September 30, 2027?
     - NO à 0.952 × 1843 : Will Abstract launch a token by June 30, 2027?
 - **5.60 $ pour 698 $** (0.8%, soit 1% par an), bloqué 373 j, visible 3.2 h, le 24/12 09:40
