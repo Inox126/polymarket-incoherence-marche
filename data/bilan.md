@@ -1,10 +1,10 @@
 # Bilan des incohérences
 
-Du 24/12/2026 09:40 au 25/12/2026 12:20 UTC : 2254 passages, 18.6 h réellement surveillées, 4946 marchés dans 1096 groupes au dernier passage.
+Du 24/12/2026 09:40 au 25/12/2026 13:14 UTC : 2364 passages, 19.5 h réellement surveillées, 4910 marchés dans 1068 groupes au dernier passage.
 
 | En moyenne à chaque passage | Groupes |
 |---|---|
-| Incohérents avant frais | 19.6 |
+| Incohérents avant frais | 19.4 |
 | Encore incohérents après frais et marge | 13.8 |
 | Confirmés, carnets relus, sans doublon | 11.1 |
 
@@ -14,13 +14,13 @@ Gain garanti maximal de chaque écart, frais déduits. L'argent reste bloqué ju
 
 | Argent bloqué | Écarts | Gain total | Mise totale | Gain médian | Durée médiane |
 |---|---|---|---|---|---|
-| 31 jours ou moins | 71 | 506.56 $ | 136298 $ | 0.35 $ | 35 min |
-| plus de 31 jours | 36 | 152.23 $ | 24579 $ | 2.72 $ | 3.6 h |
+| 31 jours ou moins | 72 | 710.83 $ | 150961 $ | 0.36 $ | 37 min |
+| plus de 31 jours | 36 | 152.47 $ | 24647 $ | 2.72 $ | 3.6 h |
 
 | Famille | Écarts | Gain total |
 |---|---|---|
-| cours touché | 39 | 487.13 $ |
-| seuils | 45 | 134.27 $ |
+| cours touché | 40 | 691.40 $ |
+| seuils | 45 | 134.51 $ |
 | échéances | 7 | 28.33 $ |
 | tranches de température | 1 | 3.69 $ |
 | cours final / cours touché | 1 | 2.73 $ |
@@ -28,17 +28,17 @@ Gain garanti maximal de chaque écart, frais déduits. L'argent reste bloqué ju
 
 ## Les 15 plus gros
 
+- **257.70 $ pour 42241 $** (0.6%, soit 33% par an), bloqué 7 j, visible 2.7 h, le 25/12 10:30
+    - YES à 0.010 × 16777 : Will Bitcoin dip to $35,000 by December 31, 2026?
+    - YES à 0.032 × 25722 : Will Bitcoin dip to $40,000 by December 31, 2026?
+    - NO à 0.961 × 25722 : Will Bitcoin dip to $40,000 in December?
+    - NO à 0.985 × 16777 : Will Bitcoin dip to $35,000 in December?
 - **161.16 $ pour 25724 $** (0.6%, soit 33% par an), bloqué 7 j, visible 2.3 h, le 25/12 05:54
     - YES à 0.030 × 25886 : Will Bitcoin dip to $40,000 by December 31, 2026?
     - NO à 0.963 × 25886 : Will Bitcoin dip to $40,000 in December?
 - **59.11 $ pour 9134 $** (0.6%, soit 31% par an), bloqué 8 j, visible 2.2 h, le 24/12 13:02
     - YES à 0.050 × 9193 : Will Bitcoin dip to $40,000 by December 31, 2026?
     - NO à 0.942 × 9193 : Will Bitcoin dip to $40,000 in December?
-- **57.83 $ pour 28820 $** (0.2%, soit 11% par an), bloqué 7 j, visible 109 min, le 25/12 10:30
-    - YES à 0.010 × 15076 : Will Bitcoin dip to $35,000 by December 31, 2026?
-    - YES à 0.030 × 13801 : Will Bitcoin dip to $40,000 by December 31, 2026?
-    - NO à 0.967 × 13801 : Will Bitcoin dip to $40,000 in December?
-    - NO à 0.988 × 15076 : Will Bitcoin dip to $35,000 in December?
 - **51.93 $ pour 18065 $** (0.3%, soit 14% par an), bloqué 8 j, visible 5.6 h, le 24/12 09:53
     - YES à 0.027 × 4814 : Will Bitcoin reach $60,000 by December 31, 2026?
     - YES à 0.009 × 13303 : Will Bitcoin reach $65,000 by December 31, 2026?
