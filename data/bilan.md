@@ -1,10 +1,10 @@
 # Bilan des incohérences
 
-Du 24/12/2026 09:40 au 26/12/2026 20:58 UTC : 5282 passages, 43.7 h réellement surveillées, 4654 marchés dans 998 groupes au dernier passage.
+Du 24/12/2026 09:40 au 26/12/2026 21:52 UTC : 5392 passages, 44.6 h réellement surveillées, 4575 marchés dans 978 groupes au dernier passage.
 
 | En moyenne à chaque passage | Groupes |
 |---|---|
-| Incohérents avant frais | 16.9 |
+| Incohérents avant frais | 16.8 |
 | Encore incohérents après frais et marge | 12.8 |
 | Confirmés, carnets relus, sans doublon | 10.0 |
 
@@ -14,15 +14,15 @@ Gain garanti maximal de chaque écart, frais déduits. L'argent reste bloqué ju
 
 | Argent bloqué | Écarts | Gain total | Mise totale | Gain médian | Durée médiane |
 |---|---|---|---|---|---|
-| 31 jours ou moins | 143 | 856.03 $ | 210155 $ | 0.23 $ | 22 min |
-| plus de 31 jours | 72 | 223.69 $ | 40012 $ | 1.66 $ | 5.6 h |
+| 31 jours ou moins | 146 | 856.45 $ | 210361 $ | 0.22 $ | 20 min |
+| plus de 31 jours | 72 | 223.70 $ | 40014 $ | 1.66 $ | 5.6 h |
 
 | Famille | Écarts | Gain total |
 |---|---|---|
 | cours touché | 64 | 825.49 $ |
-| seuils | 103 | 191.25 $ |
+| seuils | 105 | 191.48 $ |
 | échéances | 10 | 46.75 $ |
-| seuils et tranches de cours | 34 | 7.03 $ |
+| seuils et tranches de cours | 35 | 7.22 $ |
 | cours final / cours touché | 3 | 5.53 $ |
 | tranches de température | 1 | 3.69 $ |
 
@@ -76,7 +76,7 @@ Gain garanti maximal de chaque écart, frais déduits. L'argent reste bloqué ju
     - YES à 0.150 × 2536 : Will Bitcoin reach $55,000 in December?
     - NO à 0.969 × 565 : Will Bitcoin reach $60,000 by December 31, 2026?
     - NO à 0.843 × 2536 : Will Bitcoin reach $55,000 by December 31, 2026?
-- **10.86 $ pour 5585 $** (0.2%, soit 13% par an), bloqué 5 j, visible 77 min, le 26/12 19:40
+- **10.86 $ pour 5585 $** (0.2%, soit 13% par an), bloqué 5 j, visible 2.2 h, le 26/12 19:40
     - YES à 0.002 × 5596 : Will Ethereum dip to $800 by December 31, 2026?
     - NO à 0.996 × 5596 : Will Ethereum dip to $800 in December?
 - **9.62 $ pour 5450 $** (0.2%, soit 11% par an), bloqué 6 j, visible 49 s, le 26/12 05:10
@@ -92,7 +92,7 @@ Coût, frais compris, du panier le moins cher qui rapporte 1 $ à coup sûr. Sou
 
 | Famille | Meilleur | Médian |
 |---|---|---|
-| cours final / cours touché | 0.9349 | 0.9952 |
+| cours final / cours touché | 0.9349 | 0.9953 |
 | seuils et tranches de cours | 0.9349 | 0.9957 |
 | seuils | 0.9649 | 0.9801 |
 | température min / max | 0.9755 | 1.0008 |
