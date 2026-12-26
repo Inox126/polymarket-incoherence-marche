@@ -25,6 +25,8 @@ jobs:
     timeout-minutes: 355
     steps:
       - uses: actions/checkout@v5
+        with:
+          ref: main     # sinon un relevé resté en file partirait de données périmées
       - uses: actions/setup-python@v6
         with:
           python-version: "3.12"
@@ -49,8 +51,10 @@ jobs:
             git add data
             if ! git diff --cached --quiet; then
               git commit -qm "relevés $(date -u +%Y-%m-%dT%H:%MZ)"
-              git pull -q --rebase && git push -q
+              # en cas d'échec (réseau, conflit), la tranche suivante réessaie
+              if git pull -q --rebase -X theirs; then git push -q || true; else git rebase --abort || true; fi
             fi
           done
+          git pull -q --rebase -X theirs && git push -q
           cat data/bilan.md >> "$GITHUB_STEP_SUMMARY"
           exit $code
