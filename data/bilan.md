@@ -1,6 +1,6 @@
 # Bilan des incohérences
 
-Du 24/12/2026 09:40 au 26/12/2026 21:52 UTC : 5392 passages, 44.6 h réellement surveillées, 4575 marchés dans 978 groupes au dernier passage.
+Du 24/12/2026 09:40 au 26/12/2026 21:59 UTC : 5406 passages, 44.7 h réellement surveillées, 4575 marchés dans 978 groupes au dernier passage.
 
 | En moyenne à chaque passage | Groupes |
 |---|---|
@@ -76,7 +76,7 @@ Gain garanti maximal de chaque écart, frais déduits. L'argent reste bloqué ju
     - YES à 0.150 × 2536 : Will Bitcoin reach $55,000 in December?
     - NO à 0.969 × 565 : Will Bitcoin reach $60,000 by December 31, 2026?
     - NO à 0.843 × 2536 : Will Bitcoin reach $55,000 by December 31, 2026?
-- **10.86 $ pour 5585 $** (0.2%, soit 13% par an), bloqué 5 j, visible 2.2 h, le 26/12 19:40
+- **10.86 $ pour 5585 $** (0.2%, soit 13% par an), bloqué 5 j, visible 2.3 h, le 26/12 19:40
     - YES à 0.002 × 5596 : Will Ethereum dip to $800 by December 31, 2026?
     - NO à 0.996 × 5596 : Will Ethereum dip to $800 in December?
 - **9.62 $ pour 5450 $** (0.2%, soit 11% par an), bloqué 6 j, visible 49 s, le 26/12 05:10
