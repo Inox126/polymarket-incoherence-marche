@@ -1,0 +1,2 @@
+# fichiers complétés ligne par ligne : en cas de conflit, garder les deux côtés
+data/**/*.csv merge=union
