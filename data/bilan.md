@@ -1,10 +1,10 @@
 # Bilan des incohérences
 
-Du 24/12/2026 09:40 au 26/12/2026 04:49 UTC : 3602 passages, 29.8 h réellement surveillées, 4346 marchés dans 926 groupes au dernier passage.
+Du 24/12/2026 09:40 au 26/12/2026 05:43 UTC : 3712 passages, 30.7 h réellement surveillées, 4900 marchés dans 1007 groupes au dernier passage.
 
 | En moyenne à chaque passage | Groupes |
 |---|---|
-| Incohérents avant frais | 18.0 |
+| Incohérents avant frais | 17.9 |
 | Encore incohérents après frais et marge | 13.3 |
 | Confirmés, carnets relus, sans doublon | 10.3 |
 
@@ -14,15 +14,15 @@ Gain garanti maximal de chaque écart, frais déduits. L'argent reste bloqué ju
 
 | Argent bloqué | Écarts | Gain total | Mise totale | Gain médian | Durée médiane |
 |---|---|---|---|---|---|
-| 31 jours ou moins | 102 | 815.26 $ | 190772 $ | 0.28 $ | 27 min |
+| 31 jours ou moins | 104 | 825.04 $ | 196271 $ | 0.28 $ | 27 min |
 | plus de 31 jours | 51 | 189.03 $ | 32416 $ | 2.05 $ | 5.6 h |
 
 | Famille | Écarts | Gain total |
 |---|---|---|
-| cours touché | 54 | 792.99 $ |
-| seuils | 65 | 160.56 $ |
+| cours touché | 55 | 802.62 $ |
+| seuils | 66 | 160.68 $ |
 | échéances | 9 | 39.94 $ |
-| seuils et tranches de cours | 23 | 4.38 $ |
+| seuils et tranches de cours | 23 | 4.42 $ |
 | tranches de température | 1 | 3.69 $ |
 | cours final / cours touché | 1 | 2.73 $ |
 
@@ -76,15 +76,15 @@ Gain garanti maximal de chaque écart, frais déduits. L'argent reste bloqué ju
     - YES à 0.150 × 2536 : Will Bitcoin reach $55,000 in December?
     - NO à 0.969 × 565 : Will Bitcoin reach $60,000 by December 31, 2026?
     - NO à 0.843 × 2536 : Will Bitcoin reach $55,000 by December 31, 2026?
+- **9.62 $ pour 5450 $** (0.2%, soit 11% par an), bloqué 6 j, visible 49 s, le 26/12 05:10
+    - YES à 0.011 × 5460 : Will Bitcoin dip to $35,000 by December 31, 2026?
+    - NO à 0.987 × 5460 : Will Bitcoin dip to $35,000 in December?
 - **9.14 $ pour 1139 $** (0.8%, soit 1% par an), bloqué 372 j, visible 2.1 h, le 25/12 02:35
     - YES à 0.110 × 1148 : Hotstuff FDV above $150M one day after launch?
     - NO à 0.880 × 1148 : Hotstuff FDV above $200M one day after launch?
 - **8.70 $ pour 1084 $** (0.8%, soit 1% par an), bloqué 372 j, visible 5.6 h, le 25/12 02:35
     - YES à 0.110 × 1092 : Unit FDV above $1B one day after launch?
     - NO à 0.880 × 1092 : Unit FDV above $1.5B one day after launch?
-- **7.74 $ pour 1002 $** (0.8%, soit 1% par an), bloqué 372 j, visible 5.6 h, le 24/12 17:17
-    - YES à 0.130 × 1010 : Base FDV above $8B one day after launch?
-    - NO à 0.860 × 1010 : Base FDV above $10B one day after launch?
 
 ## À quelle distance d'un écart ?
 
@@ -95,7 +95,7 @@ Coût, frais compris, du panier le moins cher qui rapporte 1 $ à coup sûr. Sou
 | cours final / cours touché | 0.9349 | 0.9951 |
 | seuils et tranches de cours | 0.9349 | 0.9957 |
 | seuils | 0.9649 | 0.9801 |
-| température min / max | 0.9755 | 1.0009 |
+| température min / max | 0.9755 | 1.0010 |
 | tranches de température | 0.9755 | 1.0008 |
 | cours touché, périodes emboîtées | 0.9808 | 0.9961 |
 | échéances | 0.9832 | 0.9959 |
