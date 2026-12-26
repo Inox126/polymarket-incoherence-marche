@@ -1,6 +1,6 @@
 # Bilan des incohérences
 
-Du 24/12/2026 09:40 au 26/12/2026 15:25 UTC : 4718 passages, 39.0 h réellement surveillées, 4893 marchés dans 981 groupes au dernier passage.
+Du 24/12/2026 09:40 au 26/12/2026 15:32 UTC : 4732 passages, 39.1 h réellement surveillées, 4893 marchés dans 981 groupes au dernier passage.
 
 | En moyenne à chaque passage | Groupes |
 |---|---|
@@ -14,13 +14,13 @@ Gain garanti maximal de chaque écart, frais déduits. L'argent reste bloqué ju
 
 | Argent bloqué | Écarts | Gain total | Mise totale | Gain médian | Durée médiane |
 |---|---|---|---|---|---|
-| 31 jours ou moins | 126 | 839.73 $ | 201419 $ | 0.23 $ | 25 min |
+| 31 jours ou moins | 127 | 839.85 $ | 201467 $ | 0.23 $ | 25 min |
 | plus de 31 jours | 61 | 214.01 $ | 37582 $ | 2.03 $ | 5.6 h |
 
 | Famille | Écarts | Gain total |
 |---|---|---|
 | cours touché | 62 | 814.47 $ |
-| seuils | 86 | 180.80 $ |
+| seuils | 87 | 180.92 $ |
 | échéances | 10 | 46.75 $ |
 | seuils et tranches de cours | 27 | 5.31 $ |
 | tranches de température | 1 | 3.69 $ |
