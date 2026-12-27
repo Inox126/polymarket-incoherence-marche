@@ -1,6 +1,6 @@
 # Bilan des incohérences
 
-Du 24/12/2026 09:40 au 27/12/2026 05:24 UTC : 6300 passages, 52.1 h réellement surveillées, 4930 marchés dans 1026 groupes au dernier passage.
+Du 24/12/2026 09:40 au 27/12/2026 06:18 UTC : 6410 passages, 53.0 h réellement surveillées, 4883 marchés dans 1018 groupes au dernier passage.
 
 | En moyenne à chaque passage | Groupes |
 |---|---|
@@ -14,12 +14,12 @@ Gain garanti maximal de chaque écart, frais déduits. L'argent reste bloqué ju
 
 | Argent bloqué | Écarts | Gain total | Mise totale | Gain médian | Durée médiane |
 |---|---|---|---|---|---|
-| 31 jours ou moins | 153 | 860.99 $ | 212750 $ | 0.22 $ | 17 min |
+| 31 jours ou moins | 154 | 861.36 $ | 212949 $ | 0.22 $ | 16 min |
 | plus de 31 jours | 73 | 233.99 $ | 41473 $ | 1.85 $ | 5.6 h |
 
 | Famille | Écarts | Gain total |
 |---|---|---|
-| cours touché | 65 | 829.03 $ |
+| cours touché | 66 | 829.41 $ |
 | seuils | 111 | 202.38 $ |
 | échéances | 10 | 46.75 $ |
 | seuils et tranches de cours | 36 | 7.61 $ |
@@ -68,7 +68,7 @@ Gain garanti maximal de chaque écart, frais déduits. L'argent reste bloqué ju
     - YES à 0.160 × 200 : Will Bitcoin reach $55,000 in December?
     - NO à 0.836 × 200 : Will Bitcoin reach $55,000 by December 31, 2026?
     - NO à 0.971 × 9920 : Will Bitcoin reach $60,000 in December?
-- **13.14 $ pour 6839 $** (0.2%, soit 14% par an), bloqué 5 j, visible 9.7 h, le 26/12 19:40
+- **13.14 $ pour 6839 $** (0.2%, soit 14% par an), bloqué 5 j, visible 10.6 h, le 26/12 19:40
     - YES à 0.002 × 5596 : Will Ethereum dip to $800 by December 31, 2026?
     - YES à 0.008 × 1256 : Will Ethereum dip to $1,000 in December?
     - NO à 0.990 × 1256 : Will Ethereum dip to $1,000 by December 31, 2026?
@@ -81,7 +81,7 @@ Gain garanti maximal de chaque écart, frais déduits. L'argent reste bloqué ju
     - YES à 0.150 × 2536 : Will Bitcoin reach $55,000 in December?
     - NO à 0.969 × 565 : Will Bitcoin reach $60,000 by December 31, 2026?
     - NO à 0.843 × 2536 : Will Bitcoin reach $55,000 by December 31, 2026?
-- **11.46 $ pour 1427 $** (0.8%, soit 1% par an), bloqué 370 j, visible 13.0 h, le 26/12 16:25
+- **11.46 $ pour 1427 $** (0.8%, soit 1% par an), bloqué 370 j, visible 13.9 h, le 26/12 16:25
     - YES à 0.110 × 1438 : Unit FDV above $1B one day after launch?
     - NO à 0.880 × 1438 : Unit FDV above $1.5B one day after launch?
 - **9.62 $ pour 5450 $** (0.2%, soit 11% par an), bloqué 6 j, visible 49 s, le 26/12 05:10
