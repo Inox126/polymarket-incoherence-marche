@@ -1,6 +1,6 @@
 # Bilan des incohérences
 
-Du 24/12/2026 09:40 au 26/12/2026 23:49 UTC : 5626 passages, 46.5 h réellement surveillées, 4463 marchés dans 954 groupes au dernier passage.
+Du 24/12/2026 09:40 au 27/12/2026 00:43 UTC : 5736 passages, 47.4 h réellement surveillées, 4408 marchés dans 947 groupes au dernier passage.
 
 | En moyenne à chaque passage | Groupes |
 |---|---|
@@ -14,15 +14,15 @@ Gain garanti maximal de chaque écart, frais déduits. L'argent reste bloqué ju
 
 | Argent bloqué | Écarts | Gain total | Mise totale | Gain médian | Durée médiane |
 |---|---|---|---|---|---|
-| 31 jours ou moins | 147 | 856.62 $ | 210439 $ | 0.23 $ | 19 min |
-| plus de 31 jours | 72 | 225.15 $ | 40235 $ | 1.66 $ | 5.6 h |
+| 31 jours ou moins | 149 | 856.93 $ | 210529 $ | 0.22 $ | 19 min |
+| plus de 31 jours | 72 | 230.99 $ | 40963 $ | 1.66 $ | 5.6 h |
 
 | Famille | Écarts | Gain total |
 |---|---|---|
 | cours touché | 64 | 825.49 $ |
-| seuils | 106 | 193.06 $ |
+| seuils | 108 | 199.15 $ |
 | échéances | 10 | 46.75 $ |
-| seuils et tranches de cours | 35 | 7.28 $ |
+| seuils et tranches de cours | 35 | 7.33 $ |
 | cours final / cours touché | 3 | 5.53 $ |
 | tranches de température | 1 | 3.69 $ |
 
@@ -76,15 +76,15 @@ Gain garanti maximal de chaque écart, frais déduits. L'argent reste bloqué ju
     - YES à 0.150 × 2536 : Will Bitcoin reach $55,000 in December?
     - NO à 0.969 × 565 : Will Bitcoin reach $60,000 by December 31, 2026?
     - NO à 0.843 × 2536 : Will Bitcoin reach $55,000 by December 31, 2026?
-- **10.86 $ pour 5585 $** (0.2%, soit 13% par an), bloqué 5 j, visible 4.1 h, le 26/12 19:40
+- **10.86 $ pour 5585 $** (0.2%, soit 13% par an), bloqué 5 j, visible 5.0 h, le 26/12 19:40
     - YES à 0.002 × 5596 : Will Ethereum dip to $800 by December 31, 2026?
     - NO à 0.996 × 5596 : Will Ethereum dip to $800 in December?
+- **10.29 $ pour 1282 $** (0.8%, soit 1% par an), bloqué 370 j, visible 8.3 h, le 26/12 16:25
+    - YES à 0.110 × 1292 : Unit FDV above $1B one day after launch?
+    - NO à 0.880 × 1292 : Unit FDV above $1.5B one day after launch?
 - **9.62 $ pour 5450 $** (0.2%, soit 11% par an), bloqué 6 j, visible 49 s, le 26/12 05:10
     - YES à 0.011 × 5460 : Will Bitcoin dip to $35,000 by December 31, 2026?
     - NO à 0.987 × 5460 : Will Bitcoin dip to $35,000 in December?
-- **9.14 $ pour 1139 $** (0.8%, soit 1% par an), bloqué 372 j, visible 2.1 h, le 25/12 02:35
-    - YES à 0.110 × 1148 : Hotstuff FDV above $150M one day after launch?
-    - NO à 0.880 × 1148 : Hotstuff FDV above $200M one day after launch?
 
 ## À quelle distance d'un écart ?
 
@@ -92,8 +92,8 @@ Coût, frais compris, du panier le moins cher qui rapporte 1 $ à coup sûr. Sou
 
 | Famille | Meilleur | Médian |
 |---|---|---|
-| cours final / cours touché | 0.9349 | 0.9953 |
-| seuils et tranches de cours | 0.9349 | 0.9957 |
+| cours final / cours touché | 0.9349 | 0.9954 |
+| seuils et tranches de cours | 0.9349 | 0.9961 |
 | seuils | 0.9649 | 0.9801 |
 | température min / max | 0.9755 | 1.0008 |
 | tranches de température | 0.9755 | 1.0008 |
