@@ -1,6 +1,6 @@
 # Bilan des incohérences
 
-Du 24/12/2026 09:40 au 27/12/2026 03:27 UTC : 6066 passages, 50.1 h réellement surveillées, 4364 marchés dans 941 groupes au dernier passage.
+Du 24/12/2026 09:40 au 27/12/2026 03:34 UTC : 6080 passages, 50.3 h réellement surveillées, 4364 marchés dans 941 groupes au dernier passage.
 
 | En moyenne à chaque passage | Groupes |
 |---|---|
@@ -14,7 +14,7 @@ Gain garanti maximal de chaque écart, frais déduits. L'argent reste bloqué ju
 
 | Argent bloqué | Écarts | Gain total | Mise totale | Gain médian | Durée médiane |
 |---|---|---|---|---|---|
-| 31 jours ou moins | 152 | 860.70 $ | 212567 $ | 0.21 $ | 18 min |
+| 31 jours ou moins | 153 | 860.81 $ | 212640 $ | 0.21 $ | 17 min |
 | plus de 31 jours | 73 | 233.96 $ | 41502 $ | 1.85 $ | 5.6 h |
 
 | Famille | Écarts | Gain total |
@@ -22,7 +22,7 @@ Gain garanti maximal de chaque écart, frais déduits. L'argent reste bloqué ju
 | cours touché | 65 | 829.02 $ |
 | seuils | 111 | 202.35 $ |
 | échéances | 10 | 46.75 $ |
-| seuils et tranches de cours | 35 | 7.33 $ |
+| seuils et tranches de cours | 36 | 7.45 $ |
 | cours final / cours touché | 3 | 5.53 $ |
 | tranches de température | 1 | 3.69 $ |
 
@@ -68,7 +68,7 @@ Gain garanti maximal de chaque écart, frais déduits. L'argent reste bloqué ju
     - YES à 0.160 × 200 : Will Bitcoin reach $55,000 in December?
     - NO à 0.836 × 200 : Will Bitcoin reach $55,000 by December 31, 2026?
     - NO à 0.971 × 9920 : Will Bitcoin reach $60,000 in December?
-- **13.14 $ pour 6839 $** (0.2%, soit 14% par an), bloqué 5 j, visible 7.8 h, le 26/12 19:40
+- **13.14 $ pour 6839 $** (0.2%, soit 14% par an), bloqué 5 j, visible 7.9 h, le 26/12 19:40
     - YES à 0.002 × 5596 : Will Ethereum dip to $800 by December 31, 2026?
     - YES à 0.008 × 1256 : Will Ethereum dip to $1,000 in December?
     - NO à 0.990 × 1256 : Will Ethereum dip to $1,000 by December 31, 2026?
@@ -81,7 +81,7 @@ Gain garanti maximal de chaque écart, frais déduits. L'argent reste bloqué ju
     - YES à 0.150 × 2536 : Will Bitcoin reach $55,000 in December?
     - NO à 0.969 × 565 : Will Bitcoin reach $60,000 by December 31, 2026?
     - NO à 0.843 × 2536 : Will Bitcoin reach $55,000 by December 31, 2026?
-- **11.46 $ pour 1427 $** (0.8%, soit 1% par an), bloqué 370 j, visible 11.0 h, le 26/12 16:25
+- **11.46 $ pour 1427 $** (0.8%, soit 1% par an), bloqué 370 j, visible 11.2 h, le 26/12 16:25
     - YES à 0.110 × 1438 : Unit FDV above $1B one day after launch?
     - NO à 0.880 × 1438 : Unit FDV above $1.5B one day after launch?
 - **9.62 $ pour 5450 $** (0.2%, soit 11% par an), bloqué 6 j, visible 49 s, le 26/12 05:10
