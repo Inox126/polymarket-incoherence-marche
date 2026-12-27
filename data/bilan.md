@@ -1,11 +1,11 @@
 # Bilan des incohérences
 
-Du 24/12/2026 09:40 au 27/12/2026 10:04 UTC : 6864 passages, 56.8 h réellement surveillées, 4955 marchés dans 1002 groupes au dernier passage.
+Du 24/12/2026 09:40 au 27/12/2026 10:59 UTC : 6974 passages, 57.7 h réellement surveillées, 4955 marchés dans 1002 groupes au dernier passage.
 
 | En moyenne à chaque passage | Groupes |
 |---|---|
 | Incohérents avant frais | 16.2 |
-| Encore incohérents après frais et marge | 12.3 |
+| Encore incohérents après frais et marge | 12.2 |
 | Confirmés, carnets relus, sans doublon | 9.8 |
 
 ## Écarts confirmés
@@ -15,12 +15,12 @@ Gain garanti maximal de chaque écart, frais déduits. L'argent reste bloqué ju
 | Argent bloqué | Écarts | Gain total | Mise totale | Gain médian | Durée médiane |
 |---|---|---|---|---|---|
 | 31 jours ou moins | 159 | 862.67 $ | 213682 $ | 0.23 $ | 15 min |
-| plus de 31 jours | 73 | 234.25 $ | 41702 $ | 1.85 $ | 5.6 h |
+| plus de 31 jours | 73 | 236.00 $ | 42767 $ | 1.95 $ | 5.6 h |
 
 | Famille | Écarts | Gain total |
 |---|---|---|
 | cours touché | 69 | 829.94 $ |
-| seuils | 111 | 202.90 $ |
+| seuils | 111 | 204.66 $ |
 | échéances | 10 | 46.75 $ |
 | seuils et tranches de cours | 38 | 8.11 $ |
 | cours final / cours touché | 3 | 5.53 $ |
@@ -68,7 +68,7 @@ Gain garanti maximal de chaque écart, frais déduits. L'argent reste bloqué ju
     - YES à 0.160 × 200 : Will Bitcoin reach $55,000 in December?
     - NO à 0.836 × 200 : Will Bitcoin reach $55,000 by December 31, 2026?
     - NO à 0.971 × 9920 : Will Bitcoin reach $60,000 in December?
-- **13.14 $ pour 6839 $** (0.2%, soit 14% par an), bloqué 5 j, visible 14.4 h, le 26/12 19:40
+- **13.14 $ pour 6839 $** (0.2%, soit 14% par an), bloqué 5 j, visible 15.3 h, le 26/12 19:40
     - YES à 0.002 × 5596 : Will Ethereum dip to $800 by December 31, 2026?
     - YES à 0.008 × 1256 : Will Ethereum dip to $1,000 in December?
     - NO à 0.990 × 1256 : Will Ethereum dip to $1,000 by December 31, 2026?
@@ -101,5 +101,5 @@ Coût, frais compris, du panier le moins cher qui rapporte 1 $ à coup sûr. Sou
 | tranches de température | 0.9755 | 1.0008 |
 | cours touché, périodes emboîtées | 0.9808 | 0.9961 |
 | échéances | 0.9832 | 0.9959 |
-| gagnant unique | 0.9896 | 1.0009 |
+| gagnant unique | 0.9896 | 1.0010 |
 | cours touché | 0.9907 | 0.9961 |
