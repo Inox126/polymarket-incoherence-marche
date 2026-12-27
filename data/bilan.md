@@ -1,11 +1,11 @@
 # Bilan des incohérences
 
-Du 24/12/2026 09:40 au 27/12/2026 07:13 UTC : 6520 passages, 53.9 h réellement surveillées, 5002 marchés dans 1054 groupes au dernier passage.
+Du 24/12/2026 09:40 au 27/12/2026 08:08 UTC : 6630 passages, 54.8 h réellement surveillées, 4881 marchés dans 1017 groupes au dernier passage.
 
 | En moyenne à chaque passage | Groupes |
 |---|---|
-| Incohérents avant frais | 16.3 |
-| Encore incohérents après frais et marge | 12.5 |
+| Incohérents avant frais | 16.2 |
+| Encore incohérents après frais et marge | 12.4 |
 | Confirmés, carnets relus, sans doublon | 9.9 |
 
 ## Écarts confirmés
@@ -68,7 +68,7 @@ Gain garanti maximal de chaque écart, frais déduits. L'argent reste bloqué ju
     - YES à 0.160 × 200 : Will Bitcoin reach $55,000 in December?
     - NO à 0.836 × 200 : Will Bitcoin reach $55,000 by December 31, 2026?
     - NO à 0.971 × 9920 : Will Bitcoin reach $60,000 in December?
-- **13.14 $ pour 6839 $** (0.2%, soit 14% par an), bloqué 5 j, visible 11.5 h, le 26/12 19:40
+- **13.14 $ pour 6839 $** (0.2%, soit 14% par an), bloqué 5 j, visible 12.5 h, le 26/12 19:40
     - YES à 0.002 × 5596 : Will Ethereum dip to $800 by December 31, 2026?
     - YES à 0.008 × 1256 : Will Ethereum dip to $1,000 in December?
     - NO à 0.990 × 1256 : Will Ethereum dip to $1,000 by December 31, 2026?
@@ -95,7 +95,7 @@ Coût, frais compris, du panier le moins cher qui rapporte 1 $ à coup sûr. Sou
 | Famille | Meilleur | Médian |
 |---|---|---|
 | cours final / cours touché | 0.9349 | 0.9957 |
-| seuils et tranches de cours | 0.9349 | 0.9971 |
+| seuils et tranches de cours | 0.9349 | 0.9972 |
 | seuils | 0.9649 | 0.9801 |
 | température min / max | 0.9755 | 1.0008 |
 | tranches de température | 0.9755 | 1.0008 |
