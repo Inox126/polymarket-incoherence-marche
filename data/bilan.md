@@ -1,11 +1,11 @@
 # Bilan des incohérences
 
-Du 24/12/2026 09:40 au 27/12/2026 09:02 UTC : 6740 passages, 55.7 h réellement surveillées, 4867 marchés dans 992 groupes au dernier passage.
+Du 24/12/2026 09:40 au 27/12/2026 09:09 UTC : 6754 passages, 55.8 h réellement surveillées, 4867 marchés dans 992 groupes au dernier passage.
 
 | En moyenne à chaque passage | Groupes |
 |---|---|
 | Incohérents avant frais | 16.2 |
-| Encore incohérents après frais et marge | 12.4 |
+| Encore incohérents après frais et marge | 12.3 |
 | Confirmés, carnets relus, sans doublon | 9.9 |
 
 ## Écarts confirmés
@@ -14,7 +14,7 @@ Gain garanti maximal de chaque écart, frais déduits. L'argent reste bloqué ju
 
 | Argent bloqué | Écarts | Gain total | Mise totale | Gain médian | Durée médiane |
 |---|---|---|---|---|---|
-| 31 jours ou moins | 158 | 862.20 $ | 213429 $ | 0.22 $ | 15 min |
+| 31 jours ou moins | 158 | 862.20 $ | 213428 $ | 0.22 $ | 15 min |
 | plus de 31 jours | 73 | 233.99 $ | 41473 $ | 1.85 $ | 5.6 h |
 
 | Famille | Écarts | Gain total |
@@ -68,7 +68,7 @@ Gain garanti maximal de chaque écart, frais déduits. L'argent reste bloqué ju
     - YES à 0.160 × 200 : Will Bitcoin reach $55,000 in December?
     - NO à 0.836 × 200 : Will Bitcoin reach $55,000 by December 31, 2026?
     - NO à 0.971 × 9920 : Will Bitcoin reach $60,000 in December?
-- **13.14 $ pour 6839 $** (0.2%, soit 14% par an), bloqué 5 j, visible 13.4 h, le 26/12 19:40
+- **13.14 $ pour 6839 $** (0.2%, soit 14% par an), bloqué 5 j, visible 13.5 h, le 26/12 19:40
     - YES à 0.002 × 5596 : Will Ethereum dip to $800 by December 31, 2026?
     - YES à 0.008 × 1256 : Will Ethereum dip to $1,000 in December?
     - NO à 0.990 × 1256 : Will Ethereum dip to $1,000 by December 31, 2026?
@@ -95,7 +95,7 @@ Coût, frais compris, du panier le moins cher qui rapporte 1 $ à coup sûr. Sou
 | Famille | Meilleur | Médian |
 |---|---|---|
 | cours final / cours touché | 0.9349 | 0.9957 |
-| seuils et tranches de cours | 0.9349 | 0.9975 |
+| seuils et tranches de cours | 0.9349 | 0.9976 |
 | seuils | 0.9649 | 0.9801 |
 | température min / max | 0.9755 | 1.0007 |
 | tranches de température | 0.9755 | 1.0008 |
