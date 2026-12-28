@@ -1,11 +1,11 @@
 # Bilan des incohérences
 
-Du 24/12/2026 09:40 au 27/12/2026 23:59 UTC : 8544 passages, 70.7 h réellement surveillées, 4400 marchés dans 885 groupes au dernier passage.
+Du 24/12/2026 09:40 au 28/12/2026 00:54 UTC : 8654 passages, 71.6 h réellement surveillées, 4378 marchés dans 882 groupes au dernier passage.
 
 | En moyenne à chaque passage | Groupes |
 |---|---|
 | Incohérents avant frais | 16.0 |
-| Encore incohérents après frais et marge | 11.7 |
+| Encore incohérents après frais et marge | 11.6 |
 | Confirmés, carnets relus, sans doublon | 9.3 |
 
 ## Écarts confirmés
@@ -102,5 +102,5 @@ Coût, frais compris, du panier le moins cher qui rapporte 1 $ à coup sûr. Sou
 | tranches de température | 0.9755 | 1.0008 |
 | cours touché, périodes emboîtées | 0.9808 | 0.9961 |
 | échéances | 0.9832 | 1.0010 |
-| gagnant unique | 0.9896 | 1.0010 |
+| gagnant unique | 0.9896 | 1.0008 |
 | cours touché | 0.9907 | 0.9961 |
