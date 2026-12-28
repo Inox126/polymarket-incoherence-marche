@@ -1,6 +1,6 @@
 # Bilan des incohérences
 
-Du 24/12/2026 09:40 au 28/12/2026 01:55 UTC : 8778 passages, 72.6 h réellement surveillées, 4362 marchés dans 880 groupes au dernier passage.
+Du 24/12/2026 09:40 au 28/12/2026 02:50 UTC : 8888 passages, 73.5 h réellement surveillées, 4355 marchés dans 879 groupes au dernier passage.
 
 | En moyenne à chaque passage | Groupes |
 |---|---|
@@ -14,12 +14,12 @@ Gain garanti maximal de chaque écart, frais déduits. L'argent reste bloqué ju
 
 | Argent bloqué | Écarts | Gain total | Mise totale | Gain médian | Durée médiane |
 |---|---|---|---|---|---|
-| 31 jours ou moins | 189 | 879.48 $ | 222217 $ | 0.26 $ | 13 min |
+| 31 jours ou moins | 190 | 908.01 $ | 236926 $ | 0.26 $ | 13 min |
 | plus de 31 jours | 74 | 236.18 $ | 42774 $ | 1.90 $ | 5.6 h |
 
 | Famille | Écarts | Gain total |
 |---|---|---|
-| cours touché | 88 | 843.37 $ |
+| cours touché | 89 | 871.90 $ |
 | seuils | 112 | 204.86 $ |
 | échéances | 10 | 46.75 $ |
 | seuils et tranches de cours | 46 | 10.11 $ |
@@ -58,6 +58,9 @@ Gain garanti maximal de chaque écart, frais déduits. L'argent reste bloqué ju
     - NO à 0.991 × 982 : Will Solana dip to $30 by December 31, 2026?
     - NO à 0.995 × 433 : Will Solana dip to $40 in December?
     - NO à 0.993 × 7465 : Will Solana dip to $30 in December?
+- **28.52 $ pour 14708 $** (0.2%, soit 17% par an), bloqué 4 j, visible 39 min, le 28/12 02:12
+    - YES à 0.027 × 14737 : Will Bitcoin dip to $40,000 by December 31, 2026?
+    - NO à 0.971 × 14737 : Will Bitcoin dip to $40,000 in December?
 - **24.93 $ pour 9895 $** (0.3%, soit 15% par an), bloqué 6 j, visible 6 min, le 25/12 21:37
     - YES à 0.027 × 9920 : Will Bitcoin reach $60,000 by December 31, 2026?
     - NO à 0.970 × 9920 : Will Bitcoin reach $60,000 in December?
@@ -85,9 +88,6 @@ Gain garanti maximal de chaque écart, frais déduits. L'argent reste bloqué ju
 - **11.46 $ pour 1427 $** (0.8%, soit 1% par an), bloqué 370 j, visible 14.1 h, le 26/12 16:25
     - YES à 0.110 × 1438 : Unit FDV above $1B one day after launch?
     - NO à 0.880 × 1438 : Unit FDV above $1.5B one day after launch?
-- **9.62 $ pour 5450 $** (0.2%, soit 11% par an), bloqué 6 j, visible 49 s, le 26/12 05:10
-    - YES à 0.011 × 5460 : Will Bitcoin dip to $35,000 by December 31, 2026?
-    - NO à 0.987 × 5460 : Will Bitcoin dip to $35,000 in December?
 
 ## À quelle distance d'un écart ?
 
