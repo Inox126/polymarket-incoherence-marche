@@ -1,6 +1,6 @@
 # Bilan des incohérences
 
-Du 24/12/2026 09:40 au 28/12/2026 02:50 UTC : 8888 passages, 73.5 h réellement surveillées, 4355 marchés dans 879 groupes au dernier passage.
+Du 24/12/2026 09:40 au 28/12/2026 03:45 UTC : 8998 passages, 74.4 h réellement surveillées, 4278 marchés dans 869 groupes au dernier passage.
 
 | En moyenne à chaque passage | Groupes |
 |---|---|
@@ -14,7 +14,7 @@ Gain garanti maximal de chaque écart, frais déduits. L'argent reste bloqué ju
 
 | Argent bloqué | Écarts | Gain total | Mise totale | Gain médian | Durée médiane |
 |---|---|---|---|---|---|
-| 31 jours ou moins | 190 | 908.01 $ | 236926 $ | 0.26 $ | 13 min |
+| 31 jours ou moins | 191 | 908.56 $ | 237230 $ | 0.26 $ | 13 min |
 | plus de 31 jours | 74 | 236.18 $ | 42774 $ | 1.90 $ | 5.6 h |
 
 | Famille | Écarts | Gain total |
@@ -22,7 +22,7 @@ Gain garanti maximal de chaque écart, frais déduits. L'argent reste bloqué ju
 | cours touché | 89 | 871.90 $ |
 | seuils | 112 | 204.86 $ |
 | échéances | 10 | 46.75 $ |
-| seuils et tranches de cours | 46 | 10.11 $ |
+| seuils et tranches de cours | 47 | 10.66 $ |
 | cours final / cours touché | 3 | 5.53 $ |
 | tranches de température | 1 | 3.69 $ |
 | cours touché, périodes emboîtées | 3 | 1.36 $ |
@@ -58,7 +58,7 @@ Gain garanti maximal de chaque écart, frais déduits. L'argent reste bloqué ju
     - NO à 0.991 × 982 : Will Solana dip to $30 by December 31, 2026?
     - NO à 0.995 × 433 : Will Solana dip to $40 in December?
     - NO à 0.993 × 7465 : Will Solana dip to $30 in December?
-- **28.52 $ pour 14708 $** (0.2%, soit 17% par an), bloqué 4 j, visible 39 min, le 28/12 02:12
+- **28.52 $ pour 14708 $** (0.2%, soit 17% par an), bloqué 4 j, visible 92 min, le 28/12 02:12
     - YES à 0.027 × 14737 : Will Bitcoin dip to $40,000 by December 31, 2026?
     - NO à 0.971 × 14737 : Will Bitcoin dip to $40,000 in December?
 - **24.93 $ pour 9895 $** (0.3%, soit 15% par an), bloqué 6 j, visible 6 min, le 25/12 21:37
