@@ -1,12 +1,12 @@
 # Bilan des incohérences
 
-Du 24/12/2026 09:40 au 29/12/2026 18:54 UTC : 12258 passages, 101.4 h réellement surveillées, 4645 marchés dans 1009 groupes au dernier passage.
+Du 24/12/2026 09:40 au 29/12/2026 19:49 UTC : 12368 passages, 102.3 h réellement surveillées, 4612 marchés dans 1005 groupes au dernier passage.
 
 | En moyenne à chaque passage | Groupes |
 |---|---|
 | Incohérents avant frais | 16.1 |
-| Encore incohérents après frais et marge | 11.2 |
-| Confirmés, carnets relus, sans doublon | 8.4 |
+| Encore incohérents après frais et marge | 11.1 |
+| Confirmés, carnets relus, sans doublon | 8.3 |
 
 ## Écarts confirmés
 
@@ -14,13 +14,13 @@ Gain garanti maximal de chaque écart, frais déduits. L'argent reste bloqué ju
 
 | Argent bloqué | Écarts | Gain total | Mise totale | Gain médian | Durée médiane |
 |---|---|---|---|---|---|
-| 31 jours ou moins | 228 | 964.19 $ | 262583 $ | 0.26 $ | 13 min |
-| plus de 31 jours | 102 | 267.30 $ | 49273 $ | 1.15 $ | 5.6 h |
+| 31 jours ou moins | 229 | 964.42 $ | 262702 $ | 0.26 $ | 14 min |
+| plus de 31 jours | 102 | 267.91 $ | 49293 $ | 1.19 $ | 5.6 h |
 
 | Famille | Écarts | Gain total |
 |---|---|---|
-| cours touché | 104 | 920.49 $ |
-| seuils | 145 | 237.14 $ |
+| cours touché | 105 | 920.73 $ |
+| seuils | 145 | 237.75 $ |
 | échéances | 10 | 46.75 $ |
 | seuils et tranches de cours | 63 | 16.09 $ |
 | cours final / cours touché | 4 | 5.97 $ |
@@ -58,7 +58,7 @@ Gain garanti maximal de chaque écart, frais déduits. L'argent reste bloqué ju
     - NO à 0.991 × 982 : Will Solana dip to $30 by December 31, 2026?
     - NO à 0.995 × 433 : Will Solana dip to $40 in December?
     - NO à 0.993 × 7465 : Will Solana dip to $30 in December?
-- **35.43 $ pour 14824 $** (0.2%, soit 36% par an), bloqué 2 j, visible 54 min, le 29/12 18:00
+- **35.43 $ pour 14824 $** (0.2%, soit 36% par an), bloqué 2 j, visible 109 min, le 29/12 18:00
     - YES à 0.009 × 14860 : Will Bitcoin dip to $40,000 by December 31, 2026?
     - NO à 0.989 × 14860 : Will Bitcoin dip to $40,000 in December?
 - **28.52 $ pour 14708 $** (0.2%, soit 17% par an), bloqué 4 j, visible 92 min, le 28/12 02:12
