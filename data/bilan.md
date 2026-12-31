@@ -1,11 +1,11 @@
 # Bilan des incohérences
 
-Du 24/12/2026 09:40 au 31/12/2026 14:32 UTC : 16632 passages, 137.6 h réellement surveillées, 4831 marchés dans 962 groupes au dernier passage.
+Du 24/12/2026 09:40 au 31/12/2026 15:27 UTC : 16742 passages, 138.6 h réellement surveillées, 4830 marchés dans 939 groupes au dernier passage.
 
 | En moyenne à chaque passage | Groupes |
 |---|---|
 | Incohérents avant frais | 16.0 |
-| Encore incohérents après frais et marge | 10.1 |
+| Encore incohérents après frais et marge | 10.0 |
 | Confirmés, carnets relus, sans doublon | 7.2 |
 
 ## Écarts confirmés
@@ -14,15 +14,15 @@ Gain garanti maximal de chaque écart, frais déduits. L'argent reste bloqué ju
 
 | Argent bloqué | Écarts | Gain total | Mise totale | Gain médian | Durée médiane |
 |---|---|---|---|---|---|
-| 31 jours ou moins | 293 | 1050.76 $ | 291283 $ | 0.26 $ | 13 min |
-| plus de 31 jours | 121 | 312.04 $ | 55821 $ | 1.17 $ | 4.0 h |
+| 31 jours ou moins | 297 | 1214.05 $ | 341170 $ | 0.26 $ | 13 min |
+| plus de 31 jours | 121 | 312.36 $ | 55921 $ | 1.17 $ | 4.5 h |
 
 | Famille | Écarts | Gain total |
 |---|---|---|
-| cours touché | 128 | 996.90 $ |
-| seuils | 174 | 286.01 $ |
+| cours touché | 130 | 1159.89 $ |
+| seuils | 174 | 286.33 $ |
 | échéances | 10 | 46.75 $ |
-| seuils et tranches de cours | 93 | 22.00 $ |
+| seuils et tranches de cours | 95 | 22.30 $ |
 | cours final / cours touché | 5 | 6.10 $ |
 | tranches de température | 1 | 3.69 $ |
 | cours touché, périodes emboîtées | 3 | 1.36 $ |
@@ -37,6 +37,9 @@ Gain garanti maximal de chaque écart, frais déduits. L'argent reste bloqué ju
 - **161.16 $ pour 25724 $** (0.6%, soit 33% par an), bloqué 7 j, visible 2.3 h, le 25/12 05:54
     - YES à 0.030 × 25886 : Will Bitcoin dip to $40,000 by December 31, 2026?
     - NO à 0.963 × 25886 : Will Bitcoin dip to $40,000 in December?
+- **130.79 $ pour 31744 $** (0.4%, soit 150% par an), bloqué 1 j, visible 8 min, le 31/12 15:18
+    - YES à 0.015 × 31875 : Will Bitcoin reach $55,000 in December?
+    - NO à 0.981 × 31875 : Will Bitcoin reach $55,000 by December 31, 2026?
 - **59.11 $ pour 9134 $** (0.6%, soit 31% par an), bloqué 8 j, visible 2.2 h, le 24/12 13:02
     - YES à 0.050 × 9193 : Will Bitcoin dip to $40,000 by December 31, 2026?
     - NO à 0.942 × 9193 : Will Bitcoin dip to $40,000 in December?
@@ -61,6 +64,9 @@ Gain garanti maximal de chaque écart, frais déduits. L'argent reste bloqué ju
 - **35.43 $ pour 14824 $** (0.2%, soit 36% par an), bloqué 2 j, visible 2.5 h, le 29/12 18:00
     - YES à 0.009 × 14860 : Will Bitcoin dip to $40,000 by December 31, 2026?
     - NO à 0.989 × 14860 : Will Bitcoin dip to $40,000 in December?
+- **32.20 $ pour 17907 $** (0.2%, soit 66% par an), bloqué 1 j, visible 6 min, le 31/12 14:53
+    - YES à 0.017 × 17939 : Will Bitcoin reach $55,000 in December?
+    - NO à 0.981 × 17939 : Will Bitcoin reach $55,000 by December 31, 2026?
 - **29.86 $ pour 9150 $** (0.3%, soit 59% par an), bloqué 2 j, visible 4.3 h, le 30/12 00:47
     - YES à 0.011 × 9180 : Will Bitcoin dip to $40,000 by December 31, 2026?
     - NO à 0.986 × 9180 : Will Bitcoin dip to $40,000 in December?
@@ -76,16 +82,6 @@ Gain garanti maximal de chaque écart, frais déduits. L'argent reste bloqué ju
 - **17.05 $ pour 3472 $** (0.5%, soit 26% par an), bloqué 7 j, visible 63 min, le 25/12 07:06
     - YES à 0.170 × 3489 : Will Bitcoin reach $55,000 in December?
     - NO à 0.822 × 3489 : Will Bitcoin reach $55,000 by December 31, 2026?
-- **15.36 $ pour 10105 $** (0.2%, soit 9% par an), bloqué 6 j, visible 8 min, le 25/12 22:01
-    - YES à 0.027 × 9920 : Will Bitcoin reach $60,000 by December 31, 2026?
-    - YES à 0.160 × 200 : Will Bitcoin reach $55,000 in December?
-    - NO à 0.836 × 200 : Will Bitcoin reach $55,000 by December 31, 2026?
-    - NO à 0.971 × 9920 : Will Bitcoin reach $60,000 in December?
-- **13.14 $ pour 6839 $** (0.2%, soit 14% par an), bloqué 5 j, visible 16.4 h, le 26/12 19:40
-    - YES à 0.002 × 5596 : Will Ethereum dip to $800 by December 31, 2026?
-    - YES à 0.008 × 1256 : Will Ethereum dip to $1,000 in December?
-    - NO à 0.990 × 1256 : Will Ethereum dip to $1,000 by December 31, 2026?
-    - NO à 0.996 × 5596 : Will Ethereum dip to $800 in December?
 
 ## À quelle distance d'un écart ?
 
