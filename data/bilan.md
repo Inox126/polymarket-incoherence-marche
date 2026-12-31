@@ -1,12 +1,12 @@
 # Bilan des incohérences
 
-Du 24/12/2026 09:40 au 31/12/2026 19:39 UTC : 16978 passages, 140.5 h réellement surveillées, 4569 marchés dans 961 groupes au dernier passage.
+Du 24/12/2026 09:40 au 31/12/2026 20:34 UTC : 17088 passages, 141.4 h réellement surveillées, 4569 marchés dans 961 groupes au dernier passage.
 
 | En moyenne à chaque passage | Groupes |
 |---|---|
 | Incohérents avant frais | 15.9 |
-| Encore incohérents après frais et marge | 10.0 |
-| Confirmés, carnets relus, sans doublon | 7.1 |
+| Encore incohérents après frais et marge | 9.9 |
+| Confirmés, carnets relus, sans doublon | 7.0 |
 
 ## Écarts confirmés
 
