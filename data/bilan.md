@@ -1,11 +1,11 @@
 # Bilan des incohérences
 
-Du 24/12/2026 09:40 au 31/12/2026 01:02 UTC : 15284 passages, 126.5 h réellement surveillées, 4320 marchés dans 896 groupes au dernier passage.
+Du 24/12/2026 09:40 au 31/12/2026 01:56 UTC : 15394 passages, 127.4 h réellement surveillées, 4318 marchés dans 891 groupes au dernier passage.
 
 | En moyenne à chaque passage | Groupes |
 |---|---|
 | Incohérents avant frais | 16.2 |
-| Encore incohérents après frais et marge | 10.5 |
+| Encore incohérents après frais et marge | 10.4 |
 | Confirmés, carnets relus, sans doublon | 7.6 |
 
 ## Écarts confirmés
@@ -14,13 +14,13 @@ Gain garanti maximal de chaque écart, frais déduits. L'argent reste bloqué ju
 
 | Argent bloqué | Écarts | Gain total | Mise totale | Gain médian | Durée médiane |
 |---|---|---|---|---|---|
-| 31 jours ou moins | 270 | 1010.08 $ | 278248 $ | 0.26 $ | 14 min |
-| plus de 31 jours | 116 | 288.00 $ | 52445 $ | 1.19 $ | 3.8 h |
+| 31 jours ou moins | 272 | 1037.98 $ | 285566 $ | 0.26 $ | 14 min |
+| plus de 31 jours | 116 | 294.96 $ | 53262 $ | 1.19 $ | 4.6 h |
 
 | Famille | Écarts | Gain total |
 |---|---|---|
-| cours touché | 122 | 959.76 $ |
-| seuils | 164 | 260.83 $ |
+| cours touché | 124 | 987.67 $ |
+| seuils | 164 | 267.79 $ |
 | échéances | 10 | 46.75 $ |
 | seuils et tranches de cours | 82 | 19.71 $ |
 | cours final / cours touché | 4 | 5.97 $ |
@@ -67,6 +67,9 @@ Gain garanti maximal de chaque écart, frais déduits. L'argent reste bloqué ju
 - **28.52 $ pour 14708 $** (0.2%, soit 17% par an), bloqué 4 j, visible 92 min, le 28/12 02:12
     - YES à 0.027 × 14737 : Will Bitcoin dip to $40,000 by December 31, 2026?
     - NO à 0.971 × 14737 : Will Bitcoin dip to $40,000 in December?
+- **27.71 $ pour 7208 $** (0.4%, soit 124% par an), bloqué 1 j, visible 4 min, le 31/12 01:51
+    - YES à 0.063 × 7236 : Will Bitcoin reach $55,000 by December 31, 2026?
+    - NO à 0.932 × 7236 : Will Bitcoin reach $55,000 in December?
 - **24.93 $ pour 9895 $** (0.3%, soit 15% par an), bloqué 6 j, visible 6 min, le 25/12 21:37
     - YES à 0.027 × 9920 : Will Bitcoin reach $60,000 by December 31, 2026?
     - NO à 0.970 × 9920 : Will Bitcoin reach $60,000 in December?
@@ -83,9 +86,6 @@ Gain garanti maximal de chaque écart, frais déduits. L'argent reste bloqué ju
     - YES à 0.008 × 1256 : Will Ethereum dip to $1,000 in December?
     - NO à 0.990 × 1256 : Will Ethereum dip to $1,000 by December 31, 2026?
     - NO à 0.996 × 5596 : Will Ethereum dip to $800 in December?
-- **12.55 $ pour 1473 $** (0.9%, soit 42% par an), bloqué 7 j, visible 7 min, le 24/12 18:58
-    - YES à 0.080 × 1486 : Will Solana dip to $50 by December 31, 2026?
-    - NO à 0.910 × 1486 : Will Solana dip to $50 in December?
 
 ## À quelle distance d'un écart ?
 
@@ -95,7 +95,7 @@ Coût, frais compris, du panier le moins cher qui rapporte 1 $ à coup sûr. Sou
 |---|---|---|
 | tranches de température | 0.9049 | 1.0008 |
 | température min / max | 0.9140 | 1.0008 |
-| cours final / cours touché | 0.9349 | 0.9961 |
+| cours final / cours touché | 0.9349 | 0.9958 |
 | seuils et tranches de cours | 0.9349 | 0.9965 |
 | seuils | 0.9515 | 0.9801 |
 | cours touché, périodes emboîtées | 0.9808 | 0.9961 |
