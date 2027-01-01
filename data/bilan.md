@@ -1,6 +1,6 @@
 # Bilan des incohérences
 
-Du 24/12/2026 09:40 au 01/01/2027 02:24 UTC : 17762 passages, 147.0 h réellement surveillées, 4303 marchés dans 894 groupes au dernier passage.
+Du 24/12/2026 09:40 au 01/01/2027 03:18 UTC : 17872 passages, 147.9 h réellement surveillées, 4337 marchés dans 918 groupes au dernier passage.
 
 | En moyenne à chaque passage | Groupes |
 |---|---|
@@ -92,7 +92,7 @@ Coût, frais compris, du panier le moins cher qui rapporte 1 $ à coup sûr. Sou
 | tranches de température | 0.9049 | 1.0008 |
 | température min / max | 0.9140 | 1.0008 |
 | cours final / cours touché | 0.9349 | 0.9956 |
-| seuils et tranches de cours | 0.9349 | 0.9958 |
+| seuils et tranches de cours | 0.9349 | 0.9957 |
 | seuils | 0.9515 | 0.9801 |
 | cours touché, périodes emboîtées | 0.9808 | 0.9961 |
 | échéances | 0.9832 | 1.0010 |
