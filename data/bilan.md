@@ -1,11 +1,11 @@
 # Bilan des incohérences
 
-Du 24/12/2026 09:40 au 02/01/2027 18:16 UTC : 21468 passages, 177.6 h réellement surveillées, 4104 marchés dans 950 groupes au dernier passage.
+Du 24/12/2026 09:40 au 02/01/2027 19:11 UTC : 21578 passages, 178.5 h réellement surveillées, 4057 marchés dans 923 groupes au dernier passage.
 
 | En moyenne à chaque passage | Groupes |
 |---|---|
 | Incohérents avant frais | 13.6 |
-| Encore incohérents après frais et marge | 8.5 |
+| Encore incohérents après frais et marge | 8.4 |
 | Confirmés, carnets relus, sans doublon | 5.8 |
 
 ## Écarts confirmés
@@ -14,7 +14,7 @@ Gain garanti maximal de chaque écart, frais déduits. L'argent reste bloqué ju
 
 | Argent bloqué | Écarts | Gain total | Mise totale | Gain médian | Durée médiane |
 |---|---|---|---|---|---|
-| 31 jours ou moins | 327 | 1342.78 $ | 347216 $ | 0.24 $ | 13 min |
+| 31 jours ou moins | 327 | 1342.80 $ | 347162 $ | 0.24 $ | 13 min |
 | plus de 31 jours | 132 | 339.24 $ | 59635 $ | 1.12 $ | 3.7 h |
 
 | Famille | Écarts | Gain total |
@@ -22,7 +22,7 @@ Gain garanti maximal de chaque écart, frais déduits. L'argent reste bloqué ju
 | cours touché | 132 | 1277.44 $ |
 | seuils | 185 | 313.20 $ |
 | échéances | 10 | 46.75 $ |
-| seuils et tranches de cours | 121 | 33.20 $ |
+| seuils et tranches de cours | 121 | 33.22 $ |
 | cours final / cours touché | 5 | 6.10 $ |
 | tranches de température | 3 | 3.96 $ |
 | cours touché, périodes emboîtées | 3 | 1.36 $ |
@@ -91,7 +91,7 @@ Coût, frais compris, du panier le moins cher qui rapporte 1 $ à coup sûr. Sou
 |---|---|---|
 | tranches de température | 0.9049 | 1.0008 |
 | température min / max | 0.9140 | 1.0006 |
-| cours final / cours touché | 0.9349 | 0.9957 |
+| cours final / cours touché | 0.9349 | 0.9958 |
 | seuils et tranches de cours | 0.9349 | 0.9964 |
 | seuils | 0.9515 | 0.9884 |
 | cours touché, périodes emboîtées | 0.9808 | 0.9970 |
